@@ -1,4 +1,6 @@
 name: Fetch event posters
+# Run on any branch (Actions tab, or: gh workflow run posters.yml --ref <branch> -f ids="id1 id2"):
+# it downloads the posters for those events and commits them to that same branch.
 on:
   workflow_dispatch:
     inputs:
@@ -23,4 +25,4 @@ jobs:
           git config user.name "myRock poster bot"
           git config user.email "actions@users.noreply.github.com"
           mkdir -p images/posters/review && git add images/posters
-          git diff --cached --quiet && echo "No change" || (git commit -m "Event posters fetched" && git push)
+          git diff --cached --quiet && echo "No change" || (git commit -m "Event posters fetched" && git pull --rebase && git push)

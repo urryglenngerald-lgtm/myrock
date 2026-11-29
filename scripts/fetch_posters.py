@@ -1,6 +1,8 @@
-"""Downloads each event's official poster (the page's og:image) into images/posters/.
+"""Downloads each event's official poster into images/posters/ (from posterSource if set: a direct image
+address or a page, else the event link; on a page it takes the flyer image or og:image).
+Never overwrites a poster that is already in the repo.
 Skips Fever / Candlelight (their own photography). Prints a report for checking."""
-import json, re, io, sys, urllib.request, urllib.parse
+import json, os, re, io, sys, urllib.request, urllib.parse
 from PIL import Image
 
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 14) myRock poster fetcher"}
@@ -19,13 +21,19 @@ def get(url):
 events = json.load(open("data/events.json"))
 for e in events:
     if ONLY and e["id"] not in ONLY: continue
-    if e.get("poster") or SKIP.search(e.get("link", "") + " " + e["title"]):
+    out = e.get("image") or f"images/posters/{e['id']}.jpg"
+    if (not ONLY and e.get("poster")) or os.path.exists(out) or SKIP.search(e.get("link", "") + " " + e["title"]):
         print("skip", e["id"]); continue
     try:
-        html, final = get(SOURCES.get(e["id"], e["link"]))
-        html = html.decode("utf-8", "ignore")
+        src_page = e.get("posterSource") or SOURCES.get(e["id"], e["link"])
+        if re.search(r"\.(jpe?g|png|webp)(\?|$)", src_page, re.I):  # a direct image address
+            html, final = "", src_page
+            m = re.match(r"(.*)", src_page)
+        else:
+            html, final = get(src_page)
+        if html: html = html.decode("utf-8", "ignore")
         # Prefer a real flyer image on the page (technoairlines shows one), else og:image
-        m = re.search(r'<img[^>]+src=["\']([^"\']+)["\'][^>]*alt=["\'][^"\']*flyer', html, re.I) or \
+        if html: m = re.search(r'<img[^>]+src=["\']([^"\']+)["\'][^>]*alt=["\'][^"\']*flyer', html, re.I) or \
             re.search(r'<img[^>]+alt=["\'][^"\']*flyer[^"\']*["\'][^>]*src=["\']([^"\']+)', html, re.I) or \
             re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)', html) or \
             re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)', html)
@@ -38,7 +46,6 @@ for e in events:
         if w < 300 or h < 200:
             print("too-small", e["id"], w, h, src); continue
         im.thumbnail((1000, 1000))
-        out = f"images/posters/{e['id']}.jpg"
         im.save(out, "JPEG", quality=82, optimize=True)
         print("ok", e["id"], f"{w}x{h}", src)
     except Exception as ex:
