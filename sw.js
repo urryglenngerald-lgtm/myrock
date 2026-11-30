@@ -1,5 +1,5 @@
 // myRock service worker: keeps the app shell available offline.
-const CACHE = "myrock-v41";
+const CACHE = "myrock-v42";
 const SHELL = ["./", "index.html", "css/style.css", "js/config.js", "js/launch.js", "js/knock.js", "js/app.js", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
@@ -10,7 +10,7 @@ self.addEventListener("activate", (e) => {
 });
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== "GET" || url.origin !== location.origin) return; // weather and fonts go straight to the network
+  if (e.request.method !== "GET" || url.origin !== location.origin || url.pathname.includes("/videos/")) return; // weather and fonts go straight to the network
   // Network first for everything, so updates show straight away. Cached copy only when offline.
   e.respondWith(fetch(e.request).then((r) => { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(e.request, copy)); return r; }).catch(() => caches.match(e.request)));
 });

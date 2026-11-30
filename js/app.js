@@ -380,6 +380,22 @@
     });
   }
 
+  /* ---------- Minuta Kollox! (one minute videos) ---------- */
+  function renderVideos(list) {
+    if (!Array.isArray(list) || !list.length) return;
+    list = list.slice().sort(function (a, b) { return String(b.added || "").localeCompare(String(a.added || "")); });
+    $("mkRow").innerHTML = list.map(function (v) {
+      return '<figure class="mk-card glass-dark"><video class="mk-vid" controls playsinline preload="none" poster="' + esc(v.poster || "") + '">' +
+        '<source src="' + esc(v.src) + '" type="video/mp4"></video>' +
+        '<figcaption class="mk-title">' + esc(v.title || "") + '</figcaption></figure>';
+    }).join("");
+    $("minuta").hidden = false;
+    // Only one video plays at a time
+    $("mkRow").addEventListener("play", function (e) {
+      document.querySelectorAll(".mk-vid").forEach(function (v) { if (v !== e.target) v.pause(); });
+    }, true);
+  }
+
   /* ---------- links from config ---------- */
   function setupLinks() {
     // Top strip: a paying sponsor if there is one, otherwise "follow us on Instagram".
@@ -469,6 +485,7 @@
     $("featured").innerHTML = '<div class="skeleton" style="height:420px"></div>';
     var demo = CFG.demo === true || /[?&]demo=1/.test(location.search);
 
+    getJSON("data/videos.json").then(renderVideos).catch(function () {});
     getJSON("data/news.json").then(function (n) { state.news = Array.isArray(n) ? n : []; renderNews(n); if (state.events) renderDiscover(); }).catch(function () { renderNews([]); });
 
     getJSON("data/events.json").catch(function () { return []; }).then(function (real) {
