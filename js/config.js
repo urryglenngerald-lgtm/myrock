@@ -6,13 +6,18 @@ window.MYROCK_CONFIG = {
   launchAt: "2026-12-15T00:00:00+01:00",
   loadingSince: "2026-11-17T00:00:00+01:00",
 
-  // Where the "Advertise" button sends people. Put the business email here.
-  adEmail: "",
+  // Where the "Advertise" links send people.
+  adEmail: "geraldsmediahouse@gmail.com",
+
+  // A PAYING SPONSOR for the top strip and the card in the feed.
+  // Leave name "" and myRock fills both spots with its own cards (follow us, send us your event).
+  // When someone pays: fill in all four. logo = an image in images/, e.g. "images/sponsor.jpg".
+  sponsor: { name: "", line: "", link: "", logo: "" },
 
   // Social pages. Leave empty ("") to hide a button.
   socials: {
-    facebook: "",
-    instagram: ""
+    facebook: "https://www.facebook.com/1433439816521144",
+    instagram: "https://www.instagram.com/myrockmalta/"
   },
 
   // Staying in (films, PS5 game, football). false = hidden, code kept. Set to true to bring it back.

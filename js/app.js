@@ -201,10 +201,21 @@
       '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
   }
 
+  function hasSponsor() { var sp = CFG.sponsor || {}; return !!(sp.name && sp.link); }
+
+  // The in-feed card: a paying sponsor if there is one, otherwise our own "send us your event" card.
   function adCard() {
-    return '<div class="fd-wrap"><a class="fd press fd-glass fd-ad" href="#" data-ad="1">' +
-      '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">Sponsored</span></span>' +
-      '<span class="fd-title">Your ad here</span><span class="fd-meta">Put your venue, brand or event in front of Malta.</span>' +
+    var sp = CFG.sponsor || {};
+    if (hasSponsor()) {
+      return '<div class="fd-wrap"><a class="fd press fd-glass fd-ad" href="' + esc(safeUrl(sp.link)) + '" target="_blank" rel="noopener noreferrer sponsored">' +
+        '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">Sponsored</span></span>' +
+        '<span class="fd-title">' + esc(sp.name) + '</span><span class="fd-meta">' + esc(sp.line || "") + '</span>' +
+        '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
+    }
+    var mail = "mailto:" + (CFG.adEmail || "geraldsmediahouse@gmail.com") + "?subject=" + encodeURIComponent("My event for myRock");
+    return '<div class="fd-wrap"><a class="fd press fd-glass fd-ad" href="' + esc(mail) + '">' +
+      '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">Promoters</span></span>' +
+      '<span class="fd-title">Throwing something?</span><span class="fd-meta">Party, gig, festa or pop up? Send us the details and the poster to get it on myRock.</span>' +
       '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
   }
 
@@ -371,9 +382,28 @@
 
   /* ---------- links from config ---------- */
   function setupLinks() {
-    var ad = $("adSlot");
-    if (CFG.adEmail) ad.href = "mailto:" + CFG.adEmail + "?subject=" + encodeURIComponent("Advertise on myRock");
-    else ad.addEventListener("click", function (e) { e.preventDefault(); toast("Advertising opens soon"); });
+    // Top strip: a paying sponsor if there is one, otherwise "follow us on Instagram".
+    var ad = $("adSlot"), sp = CFG.sponsor || {}, ig = (CFG.socials || {}).instagram;
+    if (hasSponsor()) {
+      ad.href = safeUrl(sp.link); ad.target = "_blank"; ad.rel = "noopener noreferrer sponsored";
+      ad.querySelector(".ad-title").textContent = sp.name;
+      ad.querySelector(".ad-sub").textContent = sp.line || "";
+      ad.querySelector(".btn-white").textContent = "Check it out";
+      if (sp.logo) ad.querySelector(".ad-logo").innerHTML = '<img src="' + esc(sp.logo) + '" alt="">';
+    } else if (ig) {
+      ad.href = safeUrl(ig); ad.target = "_blank"; ad.rel = "noopener noreferrer";
+      ad.classList.add("ad-house");
+      ad.querySelector(".kicker-sm").textContent = "Follow us";
+      ad.querySelector(".ad-title").textContent = "@myrockmalta";
+      ad.querySelector(".ad-sub").textContent = "New drops weekly";
+      ad.querySelector(".btn-white").textContent = "Follow";
+      ad.querySelector(".ad-logo").innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>';
+    } else {
+      ad.hidden = true;
+    }
+    var fa = $("footAdvertise");
+    if (fa && CFG.adEmail) fa.href = "mailto:" + CFG.adEmail + "?subject=" + encodeURIComponent("Advertise on myRock");
+    else if (fa) fa.hidden = true;
 
     $("knockTile").addEventListener("click", function (e) {
       e.preventDefault();
@@ -417,12 +447,6 @@
           btn.classList.remove("pop"); void btn.offsetWidth; btn.classList.add("pop");
         });
         if (state.tab === "saved") renderSaved();
-        return;
-      }
-      var adc = e.target.closest("[data-ad]");
-      if (adc) {
-        if (CFG.adEmail) adc.href = "mailto:" + CFG.adEmail + "?subject=" + encodeURIComponent("Advertise on myRock");
-        else { e.preventDefault(); toast("Advertising opens soon"); }
         return;
       }
       var go = e.target.closest("[data-goto]");
