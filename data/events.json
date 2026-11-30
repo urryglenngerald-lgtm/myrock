@@ -28,6 +28,22 @@
   "posterBy": "Valletta Waterfront"
  },
  {
+  "id": "jazzklabb-14-songaia-2026-12-02",
+  "title": "JazzKlabb #14: SonGaia",
+  "category": "Live music",
+  "date": "2026-12-02",
+  "time": "20:00",
+  "venue": "Teatru Salesjan",
+  "town": "Sliema",
+  "price": "Free standing, tables €50",
+  "link": "https://www.showshappening.com/tsmalta/jazzklabb14",
+  "image": "images/posters/jazzklabb-14-songaia-2026-12-02.jpg",
+  "poster": true,
+  "posterBy": "Teatru Salesjan",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/jazzklabb-14-songaia-b1273648-0709-488e-a282-c15be8d90508.jpeg",
+  "blurb": "Colombian gaitas, drums and chants closing JazzKlabb's 2026 run. Free if you stand at the back, so no excuses."
+ },
+ {
   "id": "fairyland-2026",
   "title": "Fairyland: Santa's City",
   "category": "Christmas",
@@ -134,6 +150,36 @@
   "blurb": "The last Funkytown of 2026: big hair energy, 80s and 90s bangers and a Christmas twist. Tenner in."
  },
  {
+  "id": "prize-boxing-montekristo-2026-12-05",
+  "title": "Prize Boxing Promotions at Montekristo",
+  "category": "Sport",
+  "date": "2026-12-05",
+  "venue": "Montekristo Estate",
+  "town": "Siġġiewi",
+  "price": "From €35",
+  "link": "https://www.showshappening.com/bfast2night/prize-boxing-promotions-montekristo-5-dec-2026",
+  "image": "images/posters/prize-boxing-montekristo-2026-12-05.jpg",
+  "poster": true,
+  "posterBy": "Bfast2Night Entertainment",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/prize-boxing-promotions-montekristo-5-dec-2026-8e7b4b73-1958-409d-9754-380cce831216.jpeg",
+  "blurb": "Rising talent and seasoned fighters trading punches. Fight card drops soon, ringside energy guaranteed."
+ },
+ {
+  "id": "la-boheme-teatru-salesjan-2026-12-05",
+  "title": "La Bohème",
+  "category": "Classical",
+  "date": "2026-12-05",
+  "venue": "Teatru Salesjan",
+  "town": "Sliema",
+  "price": "From €25",
+  "link": "https://www.showshappening.com/tsmalta/la-boh-me",
+  "image": "images/posters/la-boheme-teatru-salesjan-2026-12-05.jpg",
+  "poster": true,
+  "posterBy": "Muzikart Ltd & Teatru Salesjan",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/la-boheme-09a6c5f6-2c84-4f48-be02-8e22f8d1baaf.jpeg",
+  "blurb": "Puccini's broke artists in Paris, cut down to six singers, piano and violin. Opera for first timers, tissues advised."
+ },
+ {
   "id": "blank-warehouse-2026-12-07",
   "title": "blank warehouse",
   "category": "Party",
@@ -148,6 +194,22 @@
   "posterBy": "YOU.mt",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/blank-warehouse-1ee49dbf-3f31-4556-a44c-5a6688e3eb61.jpeg",
   "blurb": "Zero details, maximum mystery. A warehouse night on the public holiday Monday, and that's all they're saying."
+ },
+ {
+  "id": "tease-the-season-2026-12-11",
+  "title": "Tease the Season: Burlesque & Variety Show",
+  "category": "Comedy",
+  "date": "2026-12-11",
+  "time": "20:30",
+  "venue": "Valletta Campus Theatre",
+  "town": "Valletta",
+  "price": "From €18",
+  "link": "https://www.showshappening.com/two-black-cats-comedy/tease-the-season-burlesque-variety-show-1",
+  "image": "images/posters/tease-the-season-2026-12-11.jpg",
+  "poster": true,
+  "posterBy": "Two Black Cats Comedy",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/tease-the-season-burlesque-variety-show-4aab5632-86c8-465e-b9a0-f5f7557c4683.jpeg",
+  "blurb": "Feathers, glitter, stand up by Niti Dhingra and a bit of naughty for the nice list. Sold out last year, so move."
  },
  {
   "id": "euphoria-vol-4-2026-12-12",
@@ -180,6 +242,21 @@
   "posterBy": "All Access Entertainment",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/space-motion-sky-club-12th-dec-eve-of-public-holiday-56108dd9-8c41-4bd4-ae83-301e3f0238ab.jpeg",
   "blurb": "The Diynamic man behind Woop Woop lands at Sky Club on the eve of a public holiday. Sleep is cancelled. 17+."
+ },
+ {
+  "id": "elf-the-musical-2026-12-12",
+  "title": "Elf the Musical",
+  "category": "Theatre",
+  "date": "2026-12-12",
+  "endDate": "2026-12-13",
+  "venue": "Mediterranean Conference Centre",
+  "town": "Valletta",
+  "link": "https://www.showshappening.com/CSM-Events/elf-the-musical",
+  "image": "images/posters/elf-the-musical-2026-12-12.jpg",
+  "poster": true,
+  "posterBy": "CSM Events",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/elf-the-musical-fb90cbe5-51de-4704-aaa5-97ecceaf8b50.jpeg",
+  "blurb": "Buddy the Elf takes on New York, live on stage. Singing loud for all to hear is basically mandatory."
  },
  {
   "id": "candlelight-xmas-classics-2026-12-15",
@@ -241,6 +318,22 @@
   "blurb": "Tech house to schranz across one night at The Club House. Bring earplugs and zero plans for Sunday."
  },
  {
+  "id": "christmas-ball-2026-12-19",
+  "title": "Christmas Ball 2026",
+  "category": "Christmas",
+  "date": "2026-12-19",
+  "time": "21:00",
+  "venue": "Montekristo Estate",
+  "town": "Siġġiewi",
+  "price": "From €30",
+  "link": "https://www.showshappening.com/christmas-ball/christmas-ball-2026",
+  "image": "images/posters/christmas-ball-2026-12-19.jpg",
+  "poster": true,
+  "posterBy": "Christmas Ball",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/christmas-ball-2026-1f785e53-f8bf-43c6-99a2-cac554343141.jpeg",
+  "blurb": "Open bar all night, dress code on, whole crew in tow. Early birds already gone, 17+."
+ },
+ {
   "id": "candlelight-abba-2026-12-27",
   "title": "Candlelight: Tribute to ABBA",
   "category": "Candlelight",
@@ -283,5 +376,52 @@
   "posterBy": "All Access Entertainment",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/casino-royale-nye-2027-tigullio-b6707859-20b9-4995-baa6-68dfbff3541a.jpeg",
   "blurb": "Over 15 DJs, a Casino Royale theme and the countdown to 2027. Dress like a Bond villain. 17+."
+ },
+ {
+  "id": "golden-nye-2027-2026-12-31",
+  "title": "Pierre Cordina Presents Golden NYE 2027",
+  "category": "NYE",
+  "date": "2026-12-31",
+  "time": "20:30",
+  "venue": "The Renaissance, Montekristo Estate",
+  "town": "Siġġiewi",
+  "price": "Adults from €70",
+  "link": "https://www.showshappening.com/pierre-cordina/presents-golden-nye-2027",
+  "image": "images/posters/golden-nye-2027-2026-12-31.jpg",
+  "poster": true,
+  "posterBy": "Pierre Cordina",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/pierre-cordina-presents-golden-nye-2027-7513bda7-5d93-4ff6-a9eb-945ae4e1283f.jpeg",
+  "blurb": "Glen Vella, J Anvil, Sarah Bonnici and more, plus open bar and finger food. Peak Maltese pop countdown."
+ },
+ {
+  "id": "miss-roberta-nye-aria-2026-12-31",
+  "title": "Miss Roberta: NYE Experience at Aria",
+  "category": "NYE",
+  "date": "2026-12-31",
+  "venue": "Aria Complex",
+  "town": "Iklin",
+  "price": "From €20",
+  "link": "https://www.showshappening.com/missroberta/miss-roberta-nye-experience-at-aria",
+  "image": "images/posters/miss-roberta-nye-aria-2026-12-31.jpg",
+  "poster": true,
+  "posterBy": "Miss Roberta",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/miss-roberta-nye-experience-at-aria-b0073f1e-7855-4f6b-8e78-91939f51b129.png",
+  "blurb": "Miss Roberta is back at Aria for round two. Grab the crew and start visualising, as they put it."
+ },
+ {
+  "id": "la-grotta-nye-grand-blues-2026-12-31",
+  "title": "La Grotta: New Year's Eve Grand Blues",
+  "category": "NYE",
+  "date": "2026-12-31",
+  "time": "19:30",
+  "venue": "La Grotta",
+  "town": "Xlendi, Gozo",
+  "price": "€120",
+  "link": "https://www.showshappening.com/la-grotta/la-grotta-new-year-s-eve-grand-blues",
+  "image": "images/posters/la-grotta-nye-grand-blues-2026-12-31.jpg",
+  "poster": true,
+  "posterBy": "La Grotta",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/la-grotta-new-years-eve-grand-blues-fd7f01e8-c9d8-4fb7-9a41-697e2f851bfd.jpeg",
+  "blurb": "Gala dinner and live jazz from The Hague in Gozo's famous cave club. Strictly gala, 21+, fancy era unlocked."
  }
 ]
