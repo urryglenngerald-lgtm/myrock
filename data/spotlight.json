@@ -1,5 +1,14 @@
 [
   {
+    "id": "mariah-holiday-100",
+    "image": "images/spotlight/mariah-holiday-100.jpg",
+    "chip": "Charts",
+    "title": "The Queen of Christmas is back",
+    "text": "All I Want for Christmas Is You tops Billboard's Holiday 100 again, its 72nd week at No. 1.",
+    "link": "https://www.billboard.com/music/chart-beat/mariah-carey-christmas-holiday-100-first-week-2026-1236391035/",
+    "until": "2026-12-07T23:15:00+01:00"
+  },
+  {
     "id": "home-alone-carrey",
     "image": "images/spotlight/home-alone-carrey.jpg",
     "chip": "Rumour",
