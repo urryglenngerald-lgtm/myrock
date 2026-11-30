@@ -424,7 +424,7 @@
     $("knockTile").addEventListener("click", function (e) {
       e.preventDefault();
       if (KNOCK_ON) { setTab("knock"); return; }
-      var g = $("geraldEats"); if (g) g.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+      var g = $("minuta"); if (g && !g.hidden) g.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
     });
 
     var s = CFG.socials || {}, html = "";
