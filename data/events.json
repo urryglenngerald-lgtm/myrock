@@ -169,6 +169,7 @@
   "title": "La Bohème",
   "category": "Classical",
   "date": "2026-12-05",
+  "time": "19:00",
   "venue": "Teatru Salesjan",
   "town": "Sliema",
   "price": "From €25",
@@ -256,7 +257,7 @@
   "poster": true,
   "posterBy": "CSM Events",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/elf-the-musical-fb90cbe5-51de-4704-aaa5-97ecceaf8b50.jpeg",
-  "blurb": "Buddy the Elf takes on New York, live on stage. Singing loud for all to hear is basically mandatory."
+  "blurb": "Elf JR. on the big MCC stage: Buddy takes on New York. Singing loud for all to hear is basically mandatory."
  },
  {
   "id": "candlelight-xmas-classics-2026-12-15",
@@ -398,6 +399,7 @@
   "title": "Miss Roberta: NYE Experience at Aria",
   "category": "NYE",
   "date": "2026-12-31",
+  "time": "21:00",
   "venue": "Aria Complex",
   "town": "Iklin",
   "price": "From €20",
@@ -406,7 +408,7 @@
   "poster": true,
   "posterBy": "Miss Roberta",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/miss-roberta-nye-experience-at-aria-b0073f1e-7855-4f6b-8e78-91939f51b129.png",
-  "blurb": "Miss Roberta is back at Aria for round two. Grab the crew and start visualising, as they put it."
+  "blurb": "Miss Roberta back at Aria with A-Z, Abdy, Brooke, FRQNCY and Shabab Khan. Audio visual chaos till 4am."
  },
  {
   "id": "la-grotta-nye-grand-blues-2026-12-31",
@@ -422,6 +424,6 @@
   "poster": true,
   "posterBy": "La Grotta",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/la-grotta-new-years-eve-grand-blues-fd7f01e8-c9d8-4fb7-9a41-697e2f851bfd.jpeg",
-  "blurb": "Gala dinner and live jazz from The Hague in Gozo's famous cave club. Strictly gala, 21+, fancy era unlocked."
+  "blurb": "Gala dinner and live jazz from The Hague, out in Xlendi. Strictly gala dress, 21+, fancy era unlocked."
  }
 ]
