@@ -219,6 +219,16 @@
       '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
   }
 
+  // Spotlight: a picture post (news, rumour, promo) that switches itself off after its "until" time.
+  function spotCard(x) {
+    var link = safeUrl(x.link || "#"), img = esc(safeUrl(x.image));
+    return '<div class="fd-wrap"><a class="fd press" href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">' +
+      '<span class="fd-img"><img class="fd-poster" src="' + img + '" alt="' + esc(x.title || "") + '" loading="lazy"></span>' +
+      '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">' + esc(x.chip || "News") + '</span></span>' +
+      '<span class="fd-title">' + esc(x.title || "") + '</span><span class="fd-meta">' + esc(x.text || "") + '</span>' +
+      '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
+  }
+
   // Lays cards into 1 column on phones, 2 side by side on wider screens, keeping date order left to right.
   function feedHTML(cards) {
     var cols = window.innerWidth >= 600 && cards.length > 1 ? 2 : 1;
@@ -234,8 +244,13 @@
     var list = state.events.filter(function (e) { return inWindow(e, w); });
     list.sort(function (a, b) { return (b.featured ? 1 : 0) - (a.featured ? 1 : 0); });
 
+    var spots = (state.spotlight || []).map(spotCard);
     if (list.length) {
-      $("featured").innerHTML = feedHTML(list.map(fdCard));
+      var top = list.map(fdCard);
+      Array.prototype.splice.apply(top, [1, 0].concat(spots));
+      $("featured").innerHTML = feedHTML(top);
+    } else if (spots.length) {
+      $("featured").innerHTML = feedHTML(spots);
     } else {
       var other = state.when === "weekend" ? ["Check tonight", "tonight"] : ["Check the weekend", "weekend"];
       $("featured").innerHTML = state.events.length
@@ -485,6 +500,11 @@
     $("featured").innerHTML = '<div class="skeleton" style="height:420px"></div>';
     var demo = CFG.demo === true || /[?&]demo=1/.test(location.search);
 
+    getJSON("data/spotlight.json").then(function (l) {
+      var now = Date.now();
+      state.spotlight = (Array.isArray(l) ? l : []).filter(function (x) { return x.image && (!x.until || Date.parse(x.until) > now); });
+      if (state.events) renderDiscover();
+    }).catch(function () {});
     getJSON("data/videos.json").then(renderVideos).catch(function () {});
     getJSON("data/news.json").then(function (n) { state.news = Array.isArray(n) ? n : []; renderNews(n); if (state.events) renderDiscover(); }).catch(function () { renderNews([]); });
 
