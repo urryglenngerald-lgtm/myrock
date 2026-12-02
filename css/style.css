@@ -621,7 +621,7 @@ button{font:inherit}
 #geraldEats{scroll-margin-top:16px}
 
 /* House strip (no sponsor): Instagram style logo, solid border */
-.ad-house .ad-logo{border:0;background:linear-gradient(135deg,#feda75,#fa7e1e 30%,#d62976 60%,#962fbf 85%,#4f5bd5)}
+.ad-house .ad-logo{border:0;background:#1877F2}
 .foot-adv{color:#fff;font-weight:800;font-size:14px;text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}
 
 /* Minuta Kollox! videos: swipe sideways when there is more than one */
