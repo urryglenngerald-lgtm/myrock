@@ -621,7 +621,9 @@ button{font:inherit}
 #geraldEats{scroll-margin-top:16px}
 
 /* House strip (no sponsor): Instagram style logo, solid border */
-.ad-house .ad-logo{border:0;background:#1877F2}
+.ad-house .ad-logo{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.55);background:linear-gradient(160deg,rgba(66,143,255,.95),rgba(16,98,230,.92) 55%,rgba(8,66,170,.95));box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -6px 14px rgba(0,30,90,.35),0 6px 18px rgba(24,119,242,.55),0 0 0 3px rgba(255,255,255,.14)}
+.ad-house .ad-logo::before{content:"";position:absolute;left:-10%;right:-10%;top:-30%;height:62%;border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.08));pointer-events:none}
+.ad-house .ad-logo svg{position:relative;width:36px;height:36px;filter:drop-shadow(0 2px 3px rgba(0,20,70,.45))}
 .foot-adv{color:#fff;font-weight:800;font-size:14px;text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}
 
 /* Minuta Kollox! videos: swipe sideways when there is more than one */

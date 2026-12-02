@@ -428,7 +428,7 @@
       ad.querySelector(".ad-title").textContent = "myRock on Facebook";
       ad.querySelector(".ad-sub").textContent = "New drops weekly";
       ad.querySelector(".btn-white").textContent = "Follow";
-      ad.querySelector(".ad-logo").innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg>';
+      ad.querySelector(".ad-logo").innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M14.6 7.2h3V3.2h-3.4c-3.2 0-5.1 2-5.1 5.1v2.5H6.6v4.3h2.5v7.7h4.7v-7.7h3.3l.6-4.3h-3.9V8.8c0-.9.3-1.6.8-1.6z" stroke="#fff" stroke-width=".6" stroke-linejoin="round"/></svg>';
     } else {
       ad.hidden = true;
     }
