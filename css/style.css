@@ -127,7 +127,7 @@ button{font:inherit}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .tile{position:relative;min-height:128px;border-radius:20px;overflow:hidden;display:block;background:#3A0636}
 .tile .pill{position:absolute;top:10px;left:10px}
-.socials{grid-column:span 2;min-height:128px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.socials{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;margin-top:28px}
 .socials-title{font-size:32px}
 .socials-row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .socials-row a{display:flex;align-items:center;gap:6px;min-height:48px;padding:0 20px;border-radius:999px;font-size:15px;font-weight:800;text-decoration:none}
@@ -177,7 +177,7 @@ button{font:inherit}
 @media (max-width:420px){
   .brand-name{font-size:24px}
   .featured{height:300px}
-  .socials{grid-column:1/-1}
+
 }
 
 /* ===== Loading Malta (pre-launch countdown) ===== */
@@ -637,3 +637,7 @@ button{font:inherit}
 /* Purple neon glow behind the Island essentials tiles */
 .tiles{padding:6px}
 .tiles .tile{border:1.5px solid rgba(225,160,255,.9);box-shadow:0 0 0 1px rgba(200,100,255,.6),0 0 10px rgba(190,80,255,.95),0 0 26px rgba(160,50,255,.85),0 0 52px rgba(120,20,240,.7)}
+
+/* Socials buttons: same purple neon as the tiles */
+.socials-row a{border:1.5px solid rgba(225,160,255,.9);box-shadow:0 0 0 1px rgba(200,100,255,.6),0 0 10px rgba(190,80,255,.95),0 0 26px rgba(160,50,255,.85),0 0 52px rgba(120,20,240,.7)}
+.socials-row{gap:18px;padding:10px}
