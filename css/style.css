@@ -641,3 +641,6 @@ button{font:inherit}
 /* Socials buttons: same purple neon as the tiles */
 .socials-row a{border:1.5px solid rgba(225,160,255,.9);box-shadow:0 0 0 1px rgba(200,100,255,.6),0 0 10px rgba(190,80,255,.95),0 0 26px rgba(160,50,255,.85),0 0 52px rgba(120,20,240,.7)}
 .socials-row{gap:18px;padding:10px}
+
+/* Top Facebook strip: same purple neon as the tiles */
+.ad.ad-house{border:1.5px solid rgba(225,160,255,.9);box-shadow:0 0 0 1px rgba(200,100,255,.6),0 0 10px rgba(190,80,255,.95),0 0 26px rgba(160,50,255,.85),0 0 52px rgba(120,20,240,.7)}
