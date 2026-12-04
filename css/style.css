@@ -675,7 +675,7 @@ button{font:inherit}
 .ad-house{overflow:hidden}
 .ad-house .ad-rocket{display:block;position:absolute;right:92px;top:50%;width:50px;height:auto;margin-top:-23px;opacity:.85;pointer-events:none;filter:drop-shadow(0 0 6px rgba(255,255,255,.5)) drop-shadow(0 0 14px rgba(255,122,246,.7));animation:rocketFloat 2.6s ease-in-out infinite}
 .ad-house .ad-text,.ad-house .btn-white,.ad-house .ad-logo{position:relative;z-index:1}
-@media (max-width:379px){.ad-house .ad-rocket{display:none}}
+@media (max-width:599px){.ad-house .ad-rocket{display:none}}
 @media (min-width:600px){.ad-house .ad-rocket{right:auto;left:60%;width:66px;margin-top:-30px}}
 @keyframes rocketFloat{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-4px)}}
 @media (prefers-reduced-motion:reduce){.ad-house .ad-rocket{animation:none}}
