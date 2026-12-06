@@ -18,7 +18,7 @@ const LOCAL = /\b(malta|maltese|gozo|gozitan|valletta|abela|labour party|nationa
 const OUT = "data/news.json";
 
 // Keep it light: no politics, no war, no crime, no deaths.
-const BLOCK = /\b(trump|biden|harris|vance|obama|election|elect|congress|senate|senator|republican|democrat|gop|white house|president|politic\w*|vote|voting|campaign|government|minister|israel|gaza|palestin\w*|ukraine|russia|putin|war|military|ice raid|immigra\w*|deport\w*|shooting|shot|killed|kill|murder|dies|died|dead|death|obituary|rip|funeral|suicide|abuse|assault|rape|sex\w*|middle east|peace|arrest\w*|charged|trial|lawsuit|sued|sues|court|prison|jail|overdose|cancer|kills|killing|fighter jets?|jets? downed|downed|missiles?|strikes?|airstrikes?|bomb\w*|troops|army|navy|hostages?|attack\w*|crash\w*|condemn\w*|sanctions?|airspace|protest\w*|riots?|clash\w*|injur\w*|victims?|disaster|earthquake|flood\w*|terror\w*|police|tensions?|nuclear|regime|coup)\b/i;
+const BLOCK = /\b(trump|biden|harris|vance|obama|election|elect|congress|senate|senator|republican|democrat|gop|white house|president|politic\w*|vote|voting|campaign|government|minister|israel|gaza|palestin\w*|ukraine|russia|putin|war|military|ice raid|immigra\w*|deport\w*|shooting|shot|killed|kill|murder|dies|died|dead|death|obituary|rip|funeral|suicide|abuse|assault|rape|sex\w*|middle east|peace|arrest\w*|charged|trial|lawsuit|sued|sues|court|prison|jail|overdose|cancer|kills|killing|fighter jets?|jets? downed|downed|missiles?|strikes?|airstrikes?|bomb\w*|troops|army|navy|hostages?|attack\w*|crash\w*|condemn\w*|sanctions?|airspace|protest\w*|riots?|clash\w*|injur\w*|victims?|disaster|earthquake|flood\w*|terror\w*|police|tensions?|nuclear|regime|coup|execut\w*|firing squad|toxic|famine|hunger|refugees?|kidnap\w*|abduct\w*|missing|crisis|scandal|guns?|weapons?|fraud|corrupt\w*|stabb\w*|hospital|wounded|casualt\w*)\b/i;
 
 // Skip industry and business stories too: Gen Z wants stars, songs and shows, not studio mergers.
 const DULL = /\b(ceo|executive|exec|merger|acquire\w*|acquisition|layoffs?|stock|shares|earnings|revenue|deal|studios?|streaming royalt\w*|guest column|ratings|upfronts?|shareholders?|invest\w*|incentives?|tax\w*|polic\w*|tariffs?|black friday|cyber monday|prime day|sales?|discount\w*|coupon\w*|shop\w*|gift sets?|\d+% off)\b/i;
@@ -68,9 +68,14 @@ async function main() {
     return items.map((i) => ({ text: `${i.title} (${src.name})`, link: i.link, source: src.name }));
   }));
 
-  // Mix the sources: one from each in turn.
-  const mixed = [];
-  for (let k = 0; k < PER_SOURCE; k++) for (const l of lists) if (l[k]) mixed.push(l[k]);
+  // Mix the sources: one from each in turn, skipping a story already used (BBC repeats stories across feeds).
+  const mixed = [], seen = new Set();
+  for (let k = 0; k < PER_SOURCE; k++) for (const l of lists) {
+    const it = l[k]; if (!it) continue;
+    const key = it.text.toLowerCase();
+    if (seen.has(key) || seen.has(it.link)) continue;
+    seen.add(key); seen.add(it.link); mixed.push(it);
+  }
 
   if (mixed.length < 3) { console.log("Too few headlines, keeping the current news.json"); return; }
   const next = JSON.stringify(mixed, null, 2) + "\n";
