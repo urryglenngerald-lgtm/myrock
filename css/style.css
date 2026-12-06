@@ -674,5 +674,7 @@ button{font:inherit}
 .ad.ad-house{background:rgba(255,255,255,.04);-webkit-backdrop-filter:none;backdrop-filter:none}
 
 /* News bar: glassy transparent purple */
-.news.glass{background:linear-gradient(180deg,rgba(150,60,230,.38),rgba(96,20,170,.34));-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgba(220,170,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 26px rgba(70,0,130,.35)}
+.news.glass{background:linear-gradient(180deg,rgba(70,12,120,.72),rgba(40,4,78,.72));-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgba(220,170,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 26px rgba(70,0,130,.35)}
 .news .news-label{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;color:#fff;padding:0 6px 0 12px}
+.news-label .dot,.news .news-label .dot{background:var(--yellow);box-shadow:0 0 6px var(--yellow),0 0 12px rgba(255,214,0,.7)}
+.ticker .sep{color:var(--yellow);text-shadow:0 0 6px rgba(255,214,0,.7)}
