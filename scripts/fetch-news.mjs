@@ -1,13 +1,20 @@
-// Pulls showbiz headlines for the myRock news ticker and writes data/news.json.
+// Pulls showbiz and light international headlines for the myRock news ticker and writes data/news.json.
 // Runs on GitHub Actions twice a day. Headlines are credited and link to the original article.
 import { readFile, writeFile } from "node:fs/promises";
 
 const SOURCES = [
   { name: "Billboard", urls: ["https://www.billboard.com/feed/"] },
   { name: "E! News", urls: ["https://www.eonline.com/syndication/feeds/rssfeeds/topstories.xml", "https://www.eonline.com/news.rss"] },
-  { name: "Teen Vogue", urls: ["https://www.teenvogue.com/feed/culture/rss", "https://www.teenvogue.com/feed/rss"] }
+  { name: "Teen Vogue", urls: ["https://www.teenvogue.com/feed/culture/rss", "https://www.teenvogue.com/feed/rss"] },
+  // International (6 Dec 2026): light world, tech and science stories. Same filters, so no politics, war or crime.
+  { name: "BBC", urls: ["https://feeds.bbci.co.uk/news/world/rss.xml"] },
+  { name: "BBC", urls: ["https://feeds.bbci.co.uk/news/technology/rss.xml"] },
+  { name: "BBC", urls: ["https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"] }
 ];
-const PER_SOURCE = 4;
+const PER_SOURCE = 3;
+
+// No local news at all: myRock stays out of Maltese news and politics.
+const LOCAL = /\b(malta|maltese|gozo|gozitan|valletta|abela|labour party|nationalist party|partit)\b/i;
 const OUT = "data/news.json";
 
 // Keep it light: no politics, no war, no crime, no deaths.
@@ -55,7 +62,7 @@ async function main() {
   const weekAgo = Date.now() - 7 * 864e5;
   const lists = await Promise.all(SOURCES.map(async (src) => {
     const items = (await fetchSource(src))
-      .filter((i) => !BLOCK.test(i.title) && !DULL.test(i.title) && !DULL_LINK.test(i.link) && (!i.date || i.date > weekAgo) && i.title.length <= 110)
+      .filter((i) => !BLOCK.test(i.title) && !LOCAL.test(i.title) && !DULL.test(i.title) && !DULL_LINK.test(i.link) && (!i.date || i.date > weekAgo) && i.title.length <= 110)
       .slice(0, PER_SOURCE);
     console.log(`${src.name}: ${items.length} headlines kept`);
     return items.map((i) => ({ text: `${i.title} (${src.name})`, link: i.link, source: src.name }));
