@@ -6,12 +6,16 @@ const SOURCES = [
   { name: "Billboard", urls: ["https://www.billboard.com/feed/"] },
   { name: "E! News", urls: ["https://www.eonline.com/syndication/feeds/rssfeeds/topstories.xml", "https://www.eonline.com/news.rss"] },
   { name: "Teen Vogue", urls: ["https://www.teenvogue.com/feed/culture/rss", "https://www.teenvogue.com/feed/rss"] },
-  // International (6 Dec 2026): light world, tech and science stories. Same filters, so no politics, war or crime.
-  { name: "BBC", urls: ["https://feeds.bbci.co.uk/news/world/rss.xml"] },
-  { name: "BBC", urls: ["https://feeds.bbci.co.uk/news/technology/rss.xml"] },
-  { name: "BBC", urls: ["https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"] }
+  // International (6 Dec 2026): world, tech and science, heavy news included (politics, war and so on).
+  // Only local news and the most graphic or sensitive stories are left out (see GRAPHIC below).
+  { name: "BBC", world: true, urls: ["https://feeds.bbci.co.uk/news/world/rss.xml"] },
+  { name: "BBC", world: true, urls: ["https://feeds.bbci.co.uk/news/technology/rss.xml"] },
+  { name: "BBC", world: true, urls: ["https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"] }
 ];
 const PER_SOURCE = 3;
+
+// World news keeps heavy stories, but not the most graphic or sensitive ones.
+const GRAPHIC = /\b(rape\w*|sexual\w*|sex abuse|child abuse|suicide|beheaded|torture\w*|paedophil\w*|pedophil\w*)\b/i;
 
 // No local news at all: myRock stays out of Maltese news and politics.
 const LOCAL = /\b(malta|maltese|gozo|gozitan|valletta|abela|labour party|nationalist party|partit)\b/i;
@@ -62,7 +66,7 @@ async function main() {
   const weekAgo = Date.now() - 7 * 864e5;
   const lists = await Promise.all(SOURCES.map(async (src) => {
     const items = (await fetchSource(src))
-      .filter((i) => !BLOCK.test(i.title) && !LOCAL.test(i.title) && !DULL.test(i.title) && !DULL_LINK.test(i.link) && (!i.date || i.date > weekAgo) && i.title.length <= 110)
+      .filter((i) => !LOCAL.test(i.title) && (src.world ? !GRAPHIC.test(i.title) : (!BLOCK.test(i.title) && !DULL.test(i.title) && !DULL_LINK.test(i.link))) && (!i.date || i.date > weekAgo) && i.title.length <= 110)
       .slice(0, PER_SOURCE);
     console.log(`${src.name}: ${items.length} headlines kept`);
     return items.map((i) => ({ text: `${i.title} (${src.name})`, link: i.link, source: src.name }));
