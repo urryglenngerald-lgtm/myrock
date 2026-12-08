@@ -19,5 +19,12 @@
     "src": "videos/imbuljuta.mp4",
     "poster": "videos/imbuljuta.jpg",
     "added": "2026-12-04"
+  },
+  {
+    "id": "what-is-myrock",
+    "title": "What is myRock?",
+    "src": "videos/what-is-myrock.mp4",
+    "poster": "videos/what-is-myrock.jpg",
+    "added": "2026-12-08"
   }
 ]
