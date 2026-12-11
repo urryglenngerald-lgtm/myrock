@@ -678,3 +678,21 @@ button{font:inherit}
 .news .news-label{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;color:#fff;padding:0 6px 0 12px}
 .news-label .dot,.news .news-label .dot{background:var(--yellow);box-shadow:0 0 6px var(--yellow),0 0 12px rgba(255,214,0,.7)}
 .ticker .sep{color:var(--yellow);text-shadow:0 0 6px rgba(255,214,0,.7)}
+
+/* Music on: three live stream screens (swipe on phones, side by side on tablets) */
+.lm-row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 16px;margin:0 -4px;scrollbar-width:none}
+.lm-row::-webkit-scrollbar{display:none}
+.lm-card{flex:0 0 84%;scroll-snap-align:start;border-radius:20px;overflow:hidden;background:rgba(40,4,78,.72);border:1.5px solid var(--glow-edge);box-shadow:var(--glow)}
+@media (min-width:600px){.lm-row{overflow:visible}.lm-card{flex:1 1 0}}
+.lm-play{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#14060f;cursor:pointer}
+.lm-play img{width:100%;height:100%;object-fit:cover;display:block}
+.lm-card iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.lm-live{position:absolute;top:10px;left:10px;padding:3px 9px;border-radius:999px;background:#ff2d55;color:#fff;font-size:11px;font-weight:800;letter-spacing:1px}
+.lm-btn{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(48,6,78,.62);border:1px solid rgba(255,255,255,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 0 18px rgba(190,80,255,.7)}
+.lm-meta{display:flex;align-items:center;gap:10px;padding:12px 14px 14px}
+.lm-tag{flex-shrink:0;padding:3px 10px;border-radius:999px;background:var(--yellow);color:#2a0040;font-size:12px;font-weight:800}
+.lm-title{font-weight:800;font-size:15px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lm-dot{display:inline-block;width:8px;height:8px;margin-right:7px;border-radius:50%;background:#ff2d55;box-shadow:0 0 8px #ff2d55;vertical-align:1px;animation:lmPulse 1.6s ease-in-out infinite}
+@keyframes lmPulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.lm-dot{animation:none}}
+.lm-play{background:radial-gradient(circle at 50% 40%,#5a1490,#14060f 75%)}

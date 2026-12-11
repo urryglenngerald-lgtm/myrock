@@ -230,7 +230,32 @@
   }
 
   // Lays cards into 1 column on phones, 2 side by side on wider screens, keeping date order left to right.
+  // Two-column feeds: move cards from the end of the longer column to the shorter one until they end level.
+  function balanceFeeds() {
+    document.querySelectorAll(".feed").forEach(function (f) {
+      var c = f.querySelectorAll(":scope > .feed-col");
+      if (c.length !== 2) return;
+      // Original reading order: first card of column 1, first of column 2, second of column 1...
+      var items = Array.prototype.slice.call(f.querySelectorAll(":scope > .feed-col > *"));
+      if (!items[0].hasAttribute("data-ord")) {
+        var A = Array.prototype.slice.call(c[0].children), B = Array.prototype.slice.call(c[1].children), k = 0;
+        for (var i = 0; i < Math.max(A.length, B.length); i++) {
+          if (A[i]) A[i].setAttribute("data-ord", k++);
+          if (B[i]) B[i].setAttribute("data-ord", k++);
+        }
+      }
+      items.sort(function (x, y) { return x.getAttribute("data-ord") - y.getAttribute("data-ord"); });
+      // Each card goes to whichever column is shorter at that moment
+      items.forEach(function (el) { el.remove(); });
+      items.forEach(function (el) { (c[0].offsetHeight <= c[1].offsetHeight ? c[0] : c[1]).appendChild(el); });
+    });
+  }
+  var balTimer;
+  function rebalanceSoon() { clearTimeout(balTimer); balTimer = setTimeout(balanceFeeds, 120); }
+  document.addEventListener("load", function (e) { if (e.target.tagName === "IMG" && e.target.closest(".feed")) rebalanceSoon(); }, true);
+
   function feedHTML(cards) {
+    rebalanceSoon();
     var cols = window.innerWidth >= 600 && cards.length > 1 ? 2 : 1;
     if (cols === 1) return '<div class="feed"><div class="feed-col">' + cards.join("") + '</div></div>';
     var a = [], b = [];
@@ -395,6 +420,35 @@
     });
   }
 
+  /* ---------- Music on: 24/7 live YouTube streams (load only when tapped) ---------- */
+  function renderStreams(list) {
+    if (!Array.isArray(list) || !list.length) return;
+    $("lmRow").innerHTML = list.map(function (v) {
+      var id = String(v.id || "").replace(/[^A-Za-z0-9_-]/g, "");
+      return '<div class="lm-card" data-yt="' + id + '">' +
+        '<button type="button" class="lm-play press" aria-label="Play ' + esc(v.title || "") + '">' +
+        '<img src="https://i.ytimg.com/vi/' + id + '/hqdefault.jpg" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">' +
+        '<span class="lm-live">LIVE</span><span class="lm-btn" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></button>' +
+        '<div class="lm-meta"><span class="lm-tag">' + esc(v.tag || "") + '</span><span class="lm-title">' + esc(v.title || "") + '</span></div></div>';
+    }).join("");
+    $("liveMusic").hidden = false;
+    $("lmRow").addEventListener("click", function (e) {
+      var b = e.target.closest(".lm-play"); if (!b) return;
+      var card = b.closest(".lm-card"), id = card.getAttribute("data-yt");
+      // Only one stream plays at a time
+      document.querySelectorAll(".lm-card iframe").forEach(function (f) {
+        var c = f.closest(".lm-card"); f.remove(); c.querySelector(".lm-play").hidden = false;
+      });
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&playsinline=1&rel=0";
+      f.title = card.querySelector(".lm-title").textContent;
+      f.allow = "autoplay; encrypted-media; picture-in-picture";
+      f.allowFullscreen = true;
+      b.hidden = true;
+      card.insertBefore(f, card.firstChild);
+    });
+  }
+
   /* ---------- Minuta Kollox! (one minute videos) ---------- */
   function renderVideos(list) {
     if (!Array.isArray(list) || !list.length) return;
@@ -505,6 +559,7 @@
       state.spotlight = (Array.isArray(l) ? l : []).filter(function (x) { return x.image && (!x.until || Date.parse(x.until) > now); });
       if (state.events) renderDiscover();
     }).catch(function () {});
+    getJSON("data/streams.json").then(renderStreams).catch(function () {});
     getJSON("data/videos.json").then(renderVideos).catch(function () {});
     getJSON("data/news.json").then(function (n) { state.news = Array.isArray(n) ? n : []; renderNews(n); if (state.events) renderDiscover(); }).catch(function () { renderNews([]); });
 
