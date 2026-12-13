@@ -26,5 +26,12 @@
     "src": "videos/what-is-myrock.mp4",
     "poster": "videos/what-is-myrock.jpg",
     "added": "2026-12-08"
+  },
+  {
+    "id": "republic-day",
+    "title": "Republic Day: why 13 December matters",
+    "src": "videos/republic-day.mp4",
+    "poster": "videos/republic-day.jpg",
+    "added": "2026-12-13"
   }
 ]
