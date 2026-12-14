@@ -490,7 +490,7 @@
     if (hasSponsor()) {
       ad.href = safeUrl(sp.link); ad.target = "_blank"; ad.rel = "noopener noreferrer sponsored";
       ad.querySelector(".ad-title").textContent = sp.name;
-      ad.querySelector(".ad-sub").textContent = sp.line || "";
+      ad.querySelector(".ad-sub").textContent = sp.line || ""; ad.querySelector(".ad-sub").hidden = !sp.line;
       ad.querySelector(".btn-white").textContent = "Check it out";
       if (sp.logo) ad.querySelector(".ad-logo").innerHTML = '<img src="' + esc(sp.logo) + '" alt="">';
     } else if (fb) {
@@ -498,7 +498,7 @@
       ad.classList.add("ad-house");
       ad.querySelector(".kicker-sm").textContent = "Follow us";
       ad.querySelector(".ad-title").textContent = "myRock on Facebook";
-      ad.querySelector(".ad-sub").textContent = "New drops weekly";
+      ad.querySelector(".ad-sub").textContent = ""; ad.querySelector(".ad-sub").hidden = true;
       ad.querySelector(".btn-white").textContent = "Follow";
       ad.querySelector(".ad-logo").innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M14.6 7.2h3V3.2h-3.4c-3.2 0-5.1 2-5.1 5.1v2.5H6.6v4.3h2.5v7.7h4.7v-7.7h3.3l.6-4.3h-3.9V8.8c0-.9.3-1.6.8-1.6z" stroke="#fff" stroke-width=".6" stroke-linejoin="round"/></svg>';
     } else {
