@@ -1,7 +1,7 @@
 name: Update news ticker
 on:
   schedule:
-    - cron: "0 5,17 * * *"   # about 6am and 6pm Malta time
+    - cron: "7 1,5,9,13,17,21 * * *"   # every 4 hours: GitHub often runs schedules late or skips them, so extra slots keep the news fresh at least twice a day
   workflow_dispatch: {}       # lets you run it by hand from the Actions tab
 permissions:
   contents: write
