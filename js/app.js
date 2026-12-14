@@ -209,7 +209,7 @@
     var ad = (state.ads || [])[0];
     if (ad) {
       return '<div class="fd-wrap"><a class="fd press" href="' + esc(safeUrl(ad.link)) + '" target="_blank" rel="noopener noreferrer sponsored">' +
-        '<span class="fd-img"><img class="fd-poster" src="' + esc(safeUrl(ad.image)) + '" alt="' + esc(ad.name || "") + '" loading="lazy"></span>' +
+        '<span class="fd-img"><img class="fd-bg" src="' + esc(safeUrl(ad.image)) + '" alt="" aria-hidden="true" loading="lazy"><img class="fd-poster" src="' + esc(safeUrl(ad.image)) + '" alt="' + esc(ad.name || "") + '" loading="lazy"></span>' +
         '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">Ad</span></span>' +
         '<span class="fd-title">' + esc(ad.name || "") + '</span><span class="fd-meta">' + esc(ad.line || "") + '</span>' +
         '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
@@ -232,7 +232,7 @@
   function spotCard(x) {
     var link = safeUrl(x.link || "#"), img = esc(safeUrl(x.image));
     return '<div class="fd-wrap"><a class="fd press" href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">' +
-      '<span class="fd-img"><img class="fd-poster" src="' + img + '" alt="' + esc(x.title || "") + '" loading="lazy"></span>' +
+      '<span class="fd-img"><img class="fd-bg" src="' + img + '" alt="" aria-hidden="true" loading="lazy"><img class="fd-poster" src="' + img + '" alt="' + esc(x.title || "") + '" loading="lazy"></span>' +
       '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">' + esc(x.chip || "News") + '</span></span>' +
       '<span class="fd-title">' + esc(x.title || "") + '</span><span class="fd-meta">' + esc(x.text || "") + '</span>' +
       '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
@@ -256,9 +256,18 @@
       items.sort(function (x, y) { return x.getAttribute("data-ord") - y.getAttribute("data-ord"); });
       // Each card goes to whichever column is shorter at that moment
       items.forEach(function (el) { el.remove(); });
+      f.querySelectorAll(".fd-img").forEach(function (im) { im.style.minHeight = ""; });
       items.forEach(function (el) { (c[0].offsetHeight <= c[1].offsetHeight ? c[0] : c[1]).appendChild(el); });
+      // Whatever gap is left, the shorter column's pictures grow to fill it (poster stays whole on its blurred backdrop)
+      var a = c[0].offsetHeight, b = c[1].offsetHeight, S = a < b ? c[0] : c[1], gap = Math.abs(a - b);
+      if (gap < 8) return;
+      var imgs = Array.prototype.slice.call(S.querySelectorAll(".fd-img"));
+      if (!imgs.length) return;
+      var extra = gap / imgs.length;
+      imgs.forEach(function (im) { im.style.minHeight = (im.offsetHeight + extra) + "px"; });
     });
   }
+  window.addEventListener("resize", rebalanceSoon);
   var balTimer;
   function rebalanceSoon() { clearTimeout(balTimer); balTimer = setTimeout(balanceFeeds, 120); }
   document.addEventListener("load", function (e) { if (e.target.tagName === "IMG" && e.target.closest(".feed")) rebalanceSoon(); }, true);

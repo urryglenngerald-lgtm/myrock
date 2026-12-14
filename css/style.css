@@ -700,3 +700,7 @@ button{font:inherit}
 /* Event and news cards: lighter, glassier purple panel under the picture (Featured stays solid yellow) */
 .fd{background:linear-gradient(160deg,rgba(96,26,150,.46),rgba(40,6,72,.52));-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(235,190,255,.32)}
 .fd .fd-band{box-shadow:inset 0 1px 0 rgba(255,255,255,.22)}
+
+/* Pictures that grow to fill a column keep the poster centred on its blurred backdrop */
+.feed .fd-img{display:flex;align-items:center;justify-content:center}
+.feed .fd-img .fd-poster{flex:0 0 auto}
