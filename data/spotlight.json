@@ -1,5 +1,14 @@
 [
   {
+    "id": "amodei-ai-plant",
+    "image": "images/spotlight/amodei-ai-plant.jpg",
+    "chip": "AI",
+    "title": "'We don't know how AI works'",
+    "text": "Anthropic boss Dario Amodei says AI is grown more like a plant than built like a bridge.",
+    "link": "https://techcrunch.com/2025/04/24/anthropic-ceo-wants-to-open-the-black-box-of-ai-models-by-2027",
+    "until": "2026-12-16T19:05:00+01:00"
+  },
+  {
     "id": "mariah-holiday-100",
     "image": "images/spotlight/mariah-holiday-100.jpg",
     "chip": "Charts",
