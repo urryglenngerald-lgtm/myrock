@@ -1,5 +1,12 @@
 [
   {
+    "id": "myrock-is-live",
+    "title": "myRock is live!",
+    "src": "videos/myrock-is-live.mp4",
+    "poster": "videos/myrock-is-live.jpg",
+    "added": "2026-12-15"
+  },
+  {
     "id": "musk-billions",
     "title": "Elon Musk's billions, explained in Maltese money",
     "src": "videos/musk-billions.mp4",
