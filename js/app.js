@@ -205,6 +205,15 @@
 
   // The in-feed card: a paying sponsor if there is one, otherwise our own "send us your event" card.
   function adCard() {
+    // A picture ad from data/ads.json (first one still running) takes this slot first
+    var ad = (state.ads || [])[0];
+    if (ad) {
+      return '<div class="fd-wrap"><a class="fd press" href="' + esc(safeUrl(ad.link)) + '" target="_blank" rel="noopener noreferrer sponsored">' +
+        '<span class="fd-img"><img class="fd-poster" src="' + esc(safeUrl(ad.image)) + '" alt="' + esc(ad.name || "") + '" loading="lazy"></span>' +
+        '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">Ad</span></span>' +
+        '<span class="fd-title">' + esc(ad.name || "") + '</span><span class="fd-meta">' + esc(ad.line || "") + '</span>' +
+        '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
+    }
     var sp = CFG.sponsor || {};
     if (hasSponsor()) {
       return '<div class="fd-wrap"><a class="fd press fd-glass fd-ad" href="' + esc(safeUrl(sp.link)) + '" target="_blank" rel="noopener noreferrer sponsored">' +
@@ -554,6 +563,11 @@
     $("featured").innerHTML = '<div class="skeleton" style="height:420px"></div>';
     var demo = CFG.demo === true || /[?&]demo=1/.test(location.search);
 
+    getJSON("data/ads.json").then(function (l) {
+      var now = Date.now();
+      state.ads = (Array.isArray(l) ? l : []).filter(function (x) { return x.image && x.link && (!x.until || Date.parse(x.until) > now); });
+      if (state.events) renderDiscover();
+    }).catch(function () {});
     getJSON("data/spotlight.json").then(function (l) {
       var now = Date.now();
       state.spotlight = (Array.isArray(l) ? l : []).filter(function (x) { return x.image && (!x.until || Date.parse(x.until) > now); });
