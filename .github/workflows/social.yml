@@ -1,0 +1,34 @@
+name: Post an event to Facebook and Instagram
+on:
+  schedule:
+    - cron: "13 10 * * *"   # about 11:13 Malta (GitHub often runs late)
+    - cron: "13 17 * * *"   # about 18:13 Malta
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: social
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests
+      - name: Post
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+        run: python scripts/post_social.py
+      - name: Remember what was posted
+        run: |
+          if [ -n "$(git status --porcelain data/social-posted.json)" ]; then
+            git config user.name "myRock social bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add data/social-posted.json
+            git commit -m "Socials: event posted"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi
