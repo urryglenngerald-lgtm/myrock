@@ -1,5 +1,14 @@
 [
   {
+    "id": "tesla-eu-assisted-driving",
+    "image": "images/spotlight/tesla-eu-assisted-driving.jpg",
+    "chip": "Tech",
+    "title": "Tesla Assisted Driving approved EU-wide",
+    "text": "Tesla's self-driving system gets the green light across the EU, Malta included. Drivers still have to watch the road the whole time.",
+    "link": "https://evwire.com/p/eu-tcmv-tesla-assisted-driving-fsd-vote-postponed-december-15",
+    "until": "2026-12-17T19:01:00+01:00"
+  },
+  {
     "id": "gta6-suspended",
     "image": "images/spotlight/gta6-suspended.jpg",
     "chip": "Gaming",
