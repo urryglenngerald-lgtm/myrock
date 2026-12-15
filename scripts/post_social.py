@@ -84,7 +84,7 @@ def caption(e, today):
         lines.append(f"📍 {place}")
     if e.get("price"):
         lines.append(f"🎟️ {e['price']}")
-    lines += ["", "👉 Everything on this week: myrockmalta.com", ""]
+    lines += ["", "👉 Everything on this week: link in bio", ""]
     if e.get("posterBy"):
         lines += [f"Poster: {e['posterBy']}", ""]
     lines.append("myRock 🩷")
