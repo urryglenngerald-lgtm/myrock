@@ -143,7 +143,44 @@ def publish(img, text):
     print("Instagram:", post["id"])
 
 
+def plan(start, slots=("11:00", "19:00"), days=7):
+    """Write a week of posts to social/plan.json, with each 4:5 image in social/."""
+    global OUT
+    events = json.loads(EVENTS.read_text())
+    state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    folder = ROOT / "social"
+    folder.mkdir(exist_ok=True)
+    for old in folder.glob("*.jpg"):
+        old.unlink()
+    posts = []
+    for i in range(days):
+        day = start + dt.timedelta(days=i)
+        for slot in slots:
+            e = pick(events, state, day)
+            if not e:
+                continue
+            name = f"{day.isoformat()}-{slot.replace(':', '')}.jpg"
+            OUT = folder / name
+            make_image(e)
+            local = dt.datetime.combine(day, dt.time.fromisoformat(slot), MT)
+            posts.append({
+                "when_malta": local.isoformat(),
+                "when_utc": local.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "event": e["id"],
+                "title": e["title"],
+                "image_url": f"https://myrockmalta.com/social/{name}",
+                "caption": caption(e, day),
+            })
+            state[e["id"]] = day.isoformat()
+    (folder / "plan.json").write_text(json.dumps(posts, indent=1, ensure_ascii=False) + "\n")
+    live = {x["id"] for x in events if d(x.get("endDate") or x["date"]) >= start}
+    STATE.write_text(json.dumps({k: v for k, v in state.items() if k in live}, indent=2) + "\n")
+    print(f"Planned {len(posts)} posts from {start}")
+
+
 def main():
+    if len(sys.argv) > 2 and sys.argv[1] == "plan":
+        return plan(dt.date.fromisoformat(sys.argv[2]))
     today = dt.datetime.now(MT).date()
     if len(sys.argv) > 1:
         today = dt.date.fromisoformat(sys.argv[1])
