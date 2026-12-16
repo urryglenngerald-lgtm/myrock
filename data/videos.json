@@ -1,5 +1,12 @@
 [
   {
+    "id": "maltese",
+    "title": "Maltese: one tiny language, many invaders",
+    "src": "videos/maltese.mp4",
+    "poster": "videos/maltese.jpg",
+    "added": "2026-12-17"
+  },
+  {
     "id": "myrock-is-live",
     "title": "myRock is live!",
     "src": "videos/myrock-is-live.mp4",
