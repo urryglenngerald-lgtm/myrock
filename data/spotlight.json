@@ -1,5 +1,14 @@
 [
   {
+    "id": "jack-clark-singularity",
+    "image": "images/spotlight/jack-clark-singularity.jpg",
+    "chip": "AI",
+    "title": "Anthropic co-founder says the AI singularity has begun",
+    "text": "Jack Clark says there's growing evidence AI is now improving faster than humans can keep up. Big claim, big year.",
+    "link": "https://www.timeslive.co.za/news/world/2026-10-18-anthropic-co-founder-says-ai-could-boost-us-gdp-50/",
+    "until": "2026-12-18T17:35:00+01:00"
+  },
+  {
     "id": "tesla-eu-assisted-driving",
     "image": "images/spotlight/tesla-eu-assisted-driving.jpg",
     "chip": "Tech",
