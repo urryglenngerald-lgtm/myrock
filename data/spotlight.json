@@ -1,5 +1,14 @@
 [
   {
+    "id": "burnham-10-year-plan",
+    "image": "images/spotlight/burnham-10-year-plan.jpg",
+    "chip": "World",
+    "title": "Burnham's 10-year plan for Britain",
+    "text": "UK Prime Minister Andy Burnham's plan: replace the House of Lords, cap train fares, £60bn for housing and more power to the regions.",
+    "link": "https://www.itv.com/news/2026-12-12/burnham-says-10-year-plan-will-prove-he-can-make-tough-decisions",
+    "until": "2026-12-19T18:29:00+01:00"
+  },
+  {
     "id": "jack-clark-singularity",
     "image": "images/spotlight/jack-clark-singularity.jpg",
     "chip": "AI",
