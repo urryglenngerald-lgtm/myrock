@@ -332,7 +332,6 @@
   "title": "Your Finest Second Cheapest Wine Please: Standup Comedy in English",
   "category": "Comedy",
   "date": "2026-12-20",
-  "time": "20:30",
   "venue": "97Notes, Strait Street",
   "town": "Valletta",
   "price": "From €12",
@@ -771,23 +770,8 @@
   "link": "https://eventworks.mt/zionnye2027",
   "blurb": "Seaside NYE with DJ Alex Grech and Alberto Palmieri, champagne and confetti. Early bird includes a free drink. 17+.",
   "poster": true,
-  "posterBy": "Zion Bar & Restaurant",
+  "posterBy": "Reflex Promotions",
   "posterSource": "https://s3.eu-central-1.amazonaws.com/static-content.weareventworks.com/uploads/90un65wIQDhj1NC_.webp"
- },
- {
-  "id": "valletta-baroque-festival-2027-01-07",
-  "title": "Valletta Baroque Festival 2027",
-  "category": "Classical",
-  "date": "2027-01-07",
-  "endDate": "2027-01-24",
-  "venue": "Various venues",
-  "town": "Valletta",
-  "image": "images/posters/valletta-baroque-festival-2027-01-07.jpg",
-  "link": "https://www.festivals.mt/vbf",
-  "blurb": "Three weeks of baroque bangers (yes, really) in St John's Co-Cathedral, Teatru Manoel and palazzi. Peak main character energy.",
-  "poster": true,
-  "posterBy": "Festivals Malta",
-  "posterSource": "https://www.festivals.mt/vbf"
  },
  {
   "id": "brutal-rave-km3l-2027-01-08",
