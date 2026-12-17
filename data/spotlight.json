@@ -1,5 +1,14 @@
 [
   {
+    "id": "tiktok-eu-fine",
+    "image": "images/spotlight/tiktok-eu-fine.jpg",
+    "chip": "Tech",
+    "title": "TikTok fined €1.9bn by the EU",
+    "text": "Brussels wants TikTok's 'addictive' features gone, infinite scroll included. Your screen time just became EU business.",
+    "link": "https://www.euronews.com/next/2026/02/06/tiktoks-addictive-design-breaches-eu-law-commission-says",
+    "until": "2026-12-19T22:20:00+01:00"
+  },
+  {
     "id": "burnham-10-year-plan",
     "image": "images/spotlight/burnham-10-year-plan.jpg",
     "chip": "World",
