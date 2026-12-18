@@ -1,5 +1,14 @@
 [
   {
+    "id": "zuckerberg-baby-leo",
+    "image": "images/spotlight/zuckerberg-baby-leo.jpg",
+    "chip": "Celeb",
+    "title": "Welcome baby Leo, Zuckerberg's first son",
+    "text": "Mark Zuckerberg and Priscilla Chan welcome their fourth child, a boy, after three girls: Maxima, August and Aurelia.",
+    "link": "https://www.ktvu.com/news/mark-zuckerberg-priscilla-chan-expecting-fourth-child",
+    "until": "2026-12-20T17:26:00+01:00"
+  },
+  {
     "id": "tiktok-eu-fine",
     "image": "images/spotlight/tiktok-eu-fine.jpg",
     "chip": "Tech",
