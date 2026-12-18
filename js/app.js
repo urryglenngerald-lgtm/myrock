@@ -198,7 +198,7 @@
     return '<div class="fd-wrap"><a class="fd press fd-glass fd-news" href="' + esc(safeUrl(n.link || "#")) + '" target="_blank" rel="noopener noreferrer">' +
       '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">News</span><span class="fd-day">' + esc(n.source || "") + '</span></span>' +
       '<span class="fd-title">' + esc(String(n.text || "").replace(/\s*\([^)]*\)\s*$/, "")) + '</span>' +
-      '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
+      go + '</span>' + close + '</div>';
   }
 
   function hasSponsor() { var sp = CFG.sponsor || {}; return !!(sp.name && sp.link); }
@@ -225,17 +225,21 @@
     return '<div class="fd-wrap"><a class="fd press fd-glass fd-ad" href="' + esc(mail) + '">' +
       '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">Promoters</span></span>' +
       '<span class="fd-title">Throwing something?</span><span class="fd-meta">Party, gig, festa or pop up? Send us the details and the poster to get it on myRock.</span>' +
-      '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
+      go + '</span>' + close + '</div>';
   }
 
   // Spotlight: a picture post (news, rumour, promo) that switches itself off after its "until" time.
   function spotCard(x) {
-    var link = safeUrl(x.link || "#"), img = esc(safeUrl(x.image));
-    return '<div class="fd-wrap"><a class="fd press" href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">' +
+    var img = esc(safeUrl(x.image)), open, close, go;
+    if (x.link) {
+      open = '<a class="fd press" href="' + esc(safeUrl(x.link)) + '" target="_blank" rel="noopener noreferrer">';
+      close = '</a>'; go = '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span>';
+    } else { open = '<div class="fd">'; close = '</div>'; go = ''; }
+    return '<div class="fd-wrap">' + open +
       '<span class="fd-img"><img class="fd-bg" src="' + img + '" alt="" aria-hidden="true" loading="lazy"><img class="fd-poster" src="' + img + '" alt="' + esc(x.title || "") + '" loading="lazy"></span>' +
       '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">' + esc(x.chip || "News") + '</span></span>' +
       '<span class="fd-title">' + esc(x.title || "") + '</span><span class="fd-meta">' + esc(x.text || "") + '</span>' +
-      '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
+      go + '</span>' + close + '</div>';
   }
 
   // Lays cards into 1 column on phones, 2 side by side on wider screens, keeping date order left to right.
