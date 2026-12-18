@@ -198,7 +198,7 @@
     return '<div class="fd-wrap"><a class="fd press fd-glass fd-news" href="' + esc(safeUrl(n.link || "#")) + '" target="_blank" rel="noopener noreferrer">' +
       '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">News</span><span class="fd-day">' + esc(n.source || "") + '</span></span>' +
       '<span class="fd-title">' + esc(String(n.text || "").replace(/\s*\([^)]*\)\s*$/, "")) + '</span>' +
-      go + '</span>' + close + '</div>';
+      '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
   }
 
   function hasSponsor() { var sp = CFG.sponsor || {}; return !!(sp.name && sp.link); }
@@ -225,7 +225,7 @@
     return '<div class="fd-wrap"><a class="fd press fd-glass fd-ad" href="' + esc(mail) + '">' +
       '<span class="fd-band"><span class="fd-chips"><span class="fd-chip">Promoters</span></span>' +
       '<span class="fd-title">Throwing something?</span><span class="fd-meta">Party, gig, festa or pop up? Send us the details and the poster to get it on myRock.</span>' +
-      go + '</span>' + close + '</div>';
+      '<span class="fd-go" aria-hidden="true">' + ICON.ext + '</span></span></a></div>';
   }
 
   // Spotlight: a picture post (news, rumour, promo) that switches itself off after its "until" time.
