@@ -1,5 +1,13 @@
 [
   {
+    "id": "mangione-sentenced",
+    "image": "images/spotlight/mangione-sentenced.jpg",
+    "chip": "World",
+    "title": "Luigi Mangione sentenced to 35 years and 4 months",
+    "text": "The sentence is for the killing of UnitedHealthcare CEO Brian Thompson.",
+    "until": "2026-12-20T22:42:00+01:00"
+  },
+  {
     "id": "zuckerberg-baby-leo",
     "image": "images/spotlight/zuckerberg-baby-leo.jpg",
     "chip": "Celeb",
