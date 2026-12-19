@@ -1,5 +1,13 @@
 [
   {
+    "id": "claude-pretraining-limit",
+    "image": "images/spotlight/claude-pretraining-limit.jpg",
+    "chip": "AI",
+    "title": "Anthropic restricts Claude: no more help building new AI",
+    "text": "The next Opus model will block help with LLM pretraining research.",
+    "until": "2026-12-21T18:18:00+01:00"
+  },
+  {
     "id": "mangione-sentenced",
     "image": "images/spotlight/mangione-sentenced.jpg",
     "chip": "World",
