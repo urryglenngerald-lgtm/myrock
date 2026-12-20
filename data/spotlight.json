@@ -1,98 +1,106 @@
 [
-  {
-    "id": "claude-pretraining-limit",
-    "image": "images/spotlight/claude-pretraining-limit.jpg",
-    "chip": "AI",
-    "title": "Anthropic restricts Claude: no more help building new AI",
-    "text": "The next Opus model will block help with LLM pretraining research.",
-    "until": "2026-12-21T18:18:00+01:00"
-  },
-  {
-    "id": "mangione-sentenced",
-    "image": "images/spotlight/mangione-sentenced.jpg",
-    "chip": "World",
-    "title": "Luigi Mangione sentenced to 35 years and 4 months",
-    "text": "The sentence is for the killing of UnitedHealthcare CEO Brian Thompson.",
-    "until": "2026-12-20T22:42:00+01:00"
-  },
-  {
-    "id": "zuckerberg-baby-leo",
-    "image": "images/spotlight/zuckerberg-baby-leo.jpg",
-    "chip": "Celeb",
-    "title": "Welcome baby Leo, Zuckerberg's first son",
-    "text": "Mark Zuckerberg and Priscilla Chan welcome their fourth child, a boy, after three girls: Maxima, August and Aurelia.",
-    "until": "2026-12-20T17:26:00+01:00"
-  },
-  {
-    "id": "tiktok-eu-fine",
-    "image": "images/spotlight/tiktok-eu-fine.jpg",
-    "chip": "Tech",
-    "title": "TikTok fined €1.9bn by the EU",
-    "text": "Brussels wants TikTok's 'addictive' features gone, infinite scroll included. Your screen time just became EU business.",
-    "link": "https://www.euronews.com/next/2026/02/06/tiktoks-addictive-design-breaches-eu-law-commission-says",
-    "until": "2026-12-19T22:20:00+01:00"
-  },
-  {
-    "id": "burnham-10-year-plan",
-    "image": "images/spotlight/burnham-10-year-plan.jpg",
-    "chip": "World",
-    "title": "Burnham's 10-year plan for Britain",
-    "text": "UK Prime Minister Andy Burnham's plan: replace the House of Lords, cap train fares, £60bn for housing and more power to the regions.",
-    "link": "https://www.itv.com/news/2026-12-12/burnham-says-10-year-plan-will-prove-he-can-make-tough-decisions",
-    "until": "2026-12-19T18:29:00+01:00"
-  },
-  {
-    "id": "jack-clark-singularity",
-    "image": "images/spotlight/jack-clark-singularity.jpg",
-    "chip": "AI",
-    "title": "Anthropic co-founder says the AI singularity has begun",
-    "text": "Jack Clark says there's growing evidence AI is now improving faster than humans can keep up. Big claim, big year.",
-    "link": "https://www.timeslive.co.za/news/world/2026-10-18-anthropic-co-founder-says-ai-could-boost-us-gdp-50/",
-    "until": "2026-12-18T17:35:00+01:00"
-  },
-  {
-    "id": "tesla-eu-assisted-driving",
-    "image": "images/spotlight/tesla-eu-assisted-driving.jpg",
-    "chip": "Tech",
-    "title": "Tesla Assisted Driving approved EU-wide",
-    "text": "Tesla's self-driving system gets the green light across the EU, Malta included. Drivers still have to watch the road the whole time.",
-    "link": "https://evwire.com/p/eu-tcmv-tesla-assisted-driving-fsd-vote-postponed-december-15",
-    "until": "2026-12-17T19:01:00+01:00"
-  },
-  {
-    "id": "gta6-suspended",
-    "image": "images/spotlight/gta6-suspended.jpg",
-    "chip": "Gaming",
-    "title": "GTA 6 players suspended for unlocking an achievement",
-    "text": "An official GTA 6 achievement had a swear word in it, so Xbox's filters banned the players who unlocked it. Microsoft says it was a mistake and is reversing the bans.",
-    "link": "https://windowsreport.com/xbox-is-reportedly-banning-gta-6-players-after-auto-uploading-gameplay-clips",
-    "until": "2026-12-16T19:31:00+01:00"
-  },
-  {
-    "id": "amodei-ai-plant",
-    "image": "images/spotlight/amodei-ai-plant-v2.jpg",
-    "chip": "AI",
-    "title": "'We don't know how AI works'",
-    "text": "Anthropic boss Dario Amodei says AI is grown more like a plant than built like a bridge.",
-    "link": "https://techcrunch.com/2025/04/24/anthropic-ceo-wants-to-open-the-black-box-of-ai-models-by-2027",
-    "until": "2026-12-16T19:05:00+01:00"
-  },
-  {
-    "id": "mariah-holiday-100",
-    "image": "images/spotlight/mariah-holiday-100.jpg",
-    "chip": "Charts",
-    "title": "The Queen of Christmas is back",
-    "text": "All I Want for Christmas Is You tops Billboard's Holiday 100 again, its 72nd week at No. 1.",
-    "link": "https://www.billboard.com/music/chart-beat/mariah-carey-christmas-holiday-100-first-week-2026-1236391035/",
-    "until": "2026-12-07T23:15:00+01:00"
-  },
-  {
-    "id": "home-alone-carrey",
-    "image": "images/spotlight/home-alone-carrey.jpg",
-    "chip": "Rumour",
-    "title": "Jim Carrey vs Kevin?",
-    "text": "Not confirmed: Jim Carrey is being linked to the villain role in the new Home Alone sequel.",
-    "link": "https://www.fashiontimes.co.uk/jim-carrey-home-alone-sequel-casting-rumour-1768697",
-    "until": "2026-12-03T19:45:00+01:00"
-  }
+ {
+  "id": "elton-step-into-christmas",
+  "image": "images/spotlight/elton-step-into-christmas.jpg",
+  "chip": "Charts",
+  "title": "Elton John hits No. 1",
+  "text": "53 years in the making: Step Into Christmas breaks a UK chart record.",
+  "until": "2026-12-22T02:21:00+01:00"
+ },
+ {
+  "id": "claude-pretraining-limit",
+  "image": "images/spotlight/claude-pretraining-limit.jpg",
+  "chip": "AI",
+  "title": "Anthropic restricts Claude: no more help building new AI",
+  "text": "The next Opus model will block help with LLM pretraining research.",
+  "until": "2026-12-21T18:18:00+01:00"
+ },
+ {
+  "id": "mangione-sentenced",
+  "image": "images/spotlight/mangione-sentenced.jpg",
+  "chip": "World",
+  "title": "Luigi Mangione sentenced to 35 years and 4 months",
+  "text": "The sentence is for the killing of UnitedHealthcare CEO Brian Thompson.",
+  "until": "2026-12-20T22:42:00+01:00"
+ },
+ {
+  "id": "zuckerberg-baby-leo",
+  "image": "images/spotlight/zuckerberg-baby-leo.jpg",
+  "chip": "Celeb",
+  "title": "Welcome baby Leo, Zuckerberg's first son",
+  "text": "Mark Zuckerberg and Priscilla Chan welcome their fourth child, a boy, after three girls: Maxima, August and Aurelia.",
+  "until": "2026-12-20T17:26:00+01:00"
+ },
+ {
+  "id": "tiktok-eu-fine",
+  "image": "images/spotlight/tiktok-eu-fine.jpg",
+  "chip": "Tech",
+  "title": "TikTok fined €1.9bn by the EU",
+  "text": "Brussels wants TikTok's 'addictive' features gone, infinite scroll included. Your screen time just became EU business.",
+  "link": "https://www.euronews.com/next/2026/02/06/tiktoks-addictive-design-breaches-eu-law-commission-says",
+  "until": "2026-12-19T22:20:00+01:00"
+ },
+ {
+  "id": "burnham-10-year-plan",
+  "image": "images/spotlight/burnham-10-year-plan.jpg",
+  "chip": "World",
+  "title": "Burnham's 10-year plan for Britain",
+  "text": "UK Prime Minister Andy Burnham's plan: replace the House of Lords, cap train fares, £60bn for housing and more power to the regions.",
+  "link": "https://www.itv.com/news/2026-12-12/burnham-says-10-year-plan-will-prove-he-can-make-tough-decisions",
+  "until": "2026-12-19T18:29:00+01:00"
+ },
+ {
+  "id": "jack-clark-singularity",
+  "image": "images/spotlight/jack-clark-singularity.jpg",
+  "chip": "AI",
+  "title": "Anthropic co-founder says the AI singularity has begun",
+  "text": "Jack Clark says there's growing evidence AI is now improving faster than humans can keep up. Big claim, big year.",
+  "link": "https://www.timeslive.co.za/news/world/2026-10-18-anthropic-co-founder-says-ai-could-boost-us-gdp-50/",
+  "until": "2026-12-18T17:35:00+01:00"
+ },
+ {
+  "id": "tesla-eu-assisted-driving",
+  "image": "images/spotlight/tesla-eu-assisted-driving.jpg",
+  "chip": "Tech",
+  "title": "Tesla Assisted Driving approved EU-wide",
+  "text": "Tesla's self-driving system gets the green light across the EU, Malta included. Drivers still have to watch the road the whole time.",
+  "link": "https://evwire.com/p/eu-tcmv-tesla-assisted-driving-fsd-vote-postponed-december-15",
+  "until": "2026-12-17T19:01:00+01:00"
+ },
+ {
+  "id": "gta6-suspended",
+  "image": "images/spotlight/gta6-suspended.jpg",
+  "chip": "Gaming",
+  "title": "GTA 6 players suspended for unlocking an achievement",
+  "text": "An official GTA 6 achievement had a swear word in it, so Xbox's filters banned the players who unlocked it. Microsoft says it was a mistake and is reversing the bans.",
+  "link": "https://windowsreport.com/xbox-is-reportedly-banning-gta-6-players-after-auto-uploading-gameplay-clips",
+  "until": "2026-12-16T19:31:00+01:00"
+ },
+ {
+  "id": "amodei-ai-plant",
+  "image": "images/spotlight/amodei-ai-plant-v2.jpg",
+  "chip": "AI",
+  "title": "'We don't know how AI works'",
+  "text": "Anthropic boss Dario Amodei says AI is grown more like a plant than built like a bridge.",
+  "link": "https://techcrunch.com/2025/04/24/anthropic-ceo-wants-to-open-the-black-box-of-ai-models-by-2027",
+  "until": "2026-12-16T19:05:00+01:00"
+ },
+ {
+  "id": "mariah-holiday-100",
+  "image": "images/spotlight/mariah-holiday-100.jpg",
+  "chip": "Charts",
+  "title": "The Queen of Christmas is back",
+  "text": "All I Want for Christmas Is You tops Billboard's Holiday 100 again, its 72nd week at No. 1.",
+  "link": "https://www.billboard.com/music/chart-beat/mariah-carey-christmas-holiday-100-first-week-2026-1236391035/",
+  "until": "2026-12-07T23:15:00+01:00"
+ },
+ {
+  "id": "home-alone-carrey",
+  "image": "images/spotlight/home-alone-carrey.jpg",
+  "chip": "Rumour",
+  "title": "Jim Carrey vs Kevin?",
+  "text": "Not confirmed: Jim Carrey is being linked to the villain role in the new Home Alone sequel.",
+  "link": "https://www.fashiontimes.co.uk/jim-carrey-home-alone-sequel-casting-rumour-1768697",
+  "until": "2026-12-03T19:45:00+01:00"
+ }
 ]

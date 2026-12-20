@@ -1,5 +1,5 @@
 // myRock service worker: keeps the app shell available offline.
-const CACHE = "myrock-v92";
+const CACHE = "myrock-v93";
 const SHELL = ["./", "index.html", "css/style.css", "js/config.js", "js/launch.js", "js/knock.js", "js/app.js", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
