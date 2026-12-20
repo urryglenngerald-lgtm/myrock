@@ -1,5 +1,12 @@
 [
   {
+    "id": "boxing-day",
+    "title": "Boxing Day? Not in Malta",
+    "src": "videos/boxing-day.mp4",
+    "poster": "videos/boxing-day.jpg",
+    "added": "2026-12-20"
+  },
+  {
     "id": "presepju",
     "title": "Il-Presepju",
     "src": "videos/presepju.mp4",
