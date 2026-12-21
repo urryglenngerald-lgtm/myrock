@@ -240,7 +240,7 @@
   "title": "Pinokkju",
   "category": "Panto",
   "date": "2026-12-26",
-  "endDate": "2026-12-30",
+  "endDate": "2027-01-03",
   "venue": "G.F. Abela Junior College",
   "town": "Msida",
   "image": "images/posters/pinokkju-2026-12-26.jpg",
@@ -293,22 +293,6 @@
   "posterBy": "Rendezvous",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/rendezvous-new-years-edition-b1abb0fc-d9e4-44d3-9073-3aeb4008f95b.jpeg",
   "blurb": "Hip hop, pop and disco with Caligari and DJ Mel, done by midnight. The 15+ crowd's pre NYE warm up."
- },
- {
-  "id": "pantomima-mamma-mija-2026-12-28",
-  "title": "Il-Pantomima Mamma Mija",
-  "category": "Panto",
-  "date": "2026-12-28",
-  "endDate": "2027-01-03",
-  "time": "18:00",
-  "venue": "Teatru San Alwigi",
-  "town": "Birkirkara",
-  "image": "images/posters/pantomima-mamma-mija-2026-12-28.jpg",
-  "link": "https://www.ticketline.com.mt/bookings/Shows.aspx?ProductionId=1385",
-  "blurb": "The Christmas panto in Birkirkara, every evening at 6pm. Oh yes it is.",
-  "poster": true,
-  "posterBy": "TicketLine Malta",
-  "posterSource": "https://www.ticketline.com.mt/images/productions/202612panomamma.png"
  },
  {
   "id": "manoel-new-year-concerts-2026-12-29",
