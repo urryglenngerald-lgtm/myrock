@@ -1,5 +1,13 @@
 [
  {
+  "id": "tate-brothers-miami",
+  "image": "images/spotlight/tate-brothers-miami.jpg",
+  "chip": "World",
+  "title": "Tate brothers still behind bars in Miami",
+  "text": "Moved out of a special jail unit. UK extradition hearings are scheduled for January.",
+  "until": "2026-12-24T01:22:00+01:00"
+ },
+ {
   "id": "iran-bans-gta6",
   "image": "images/spotlight/iran-bans-gta6.jpg",
   "chip": "Gaming",
