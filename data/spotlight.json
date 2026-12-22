@@ -1,5 +1,13 @@
 [
  {
+  "id": "japan-space-beer",
+  "image": "images/spotlight/japan-space-beer.jpg",
+  "chip": "Space",
+  "title": "Japan is brewing beer in space",
+  "text": "Yeast fermented aboard the ISS comes back to Earth in May 2027 for a real brew.",
+  "until": "2026-12-24T18:58:00+01:00"
+ },
+ {
   "id": "tate-brothers-miami",
   "image": "images/spotlight/tate-brothers-miami.jpg",
   "chip": "World",
