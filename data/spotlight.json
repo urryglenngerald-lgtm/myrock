@@ -1,5 +1,13 @@
 [
  {
+  "id": "spacex-starship-43",
+  "image": "images/spotlight/spacex-starship-43.jpg",
+  "chip": "Space",
+  "title": "SpaceX catches Starship 43",
+  "text": "First full orbital rocket recovery: the Super Heavy booster and Ship 43 both caught by the same tower.",
+  "until": "2026-12-25T19:59:00+01:00"
+ },
+ {
   "id": "japan-space-beer",
   "image": "images/spotlight/japan-space-beer.jpg",
   "chip": "Space",
