@@ -75,20 +75,19 @@
   "blurb": "Hook, a Dame and a whole lot of cheeky Maltese jokes. Matinees and evening shows till 5 January."
  },
  {
-  "id": "the-way-to-bethlehem-2026-12-22",
-  "title": "The Way to Bethlehem: A Christmas Journey in Song",
-  "category": "Christmas",
-  "date": "2026-12-22",
-  "time": "19:00",
-  "venue": "Mdina Cathedral",
-  "town": "Mdina",
-  "price": "€15",
-  "image": "images/posters/the-way-to-bethlehem-2026-12-22.jpg",
-  "link": "https://www.showshappening.com/national-agency-for-the-performing-arts-napa/the-way-to-bethlehem",
-  "blurb": "KorMalta and Quintetto Isouard take you through the Nativity in 65 minutes of choral magic. Peak cosy, zero effort.",
+  "id": "hercules-the-panto-2026-12-23",
+  "title": "Hercules: The Panto",
+  "category": "Panto",
+  "date": "2026-12-23",
+  "endDate": "2027-01-04",
+  "venue": "Teatru Salesjan",
+  "town": "Sliema",
+  "image": "images/posters/hercules-the-panto-2026-12-23.jpg",
+  "link": "https://tsmalta.com/events/hercules-2026/",
+  "blurb": "MADC goes full Greek god: big tunes, bigger costumes and Hades plotting something dodgy. Oh no he isn't. Oh yes he is.",
   "poster": true,
-  "posterBy": "KorMalta",
-  "posterSource": "https://showshappening.blob.core.windows.net/content/events/watermarkedflyers/the-way-to-bethlehem-3703003c-628d-4537-a7a0-01f9945aeb65.jpeg"
+  "posterBy": "MADC",
+  "posterSource": "https://tsmalta.com/wp-content/uploads/2026/11/A4_-uai-1032x1440.png"
  },
  {
   "id": "after-nannas-2026-12-25",
@@ -293,6 +292,22 @@
   "posterBy": "Rendezvous",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/rendezvous-new-years-edition-b1abb0fc-d9e4-44d3-9073-3aeb4008f95b.jpeg",
   "blurb": "Hip hop, pop and disco with Caligari and DJ Mel, done by midnight. The 15+ crowd's pre NYE warm up."
+ },
+ {
+  "id": "pantomima-mamma-mija-2026-12-28",
+  "title": "Il-Pantomima Mamma Mija",
+  "category": "Panto",
+  "date": "2026-12-28",
+  "endDate": "2027-01-03",
+  "time": "18:00",
+  "venue": "Teatru San Alwigi",
+  "town": "Birkirkara",
+  "image": "images/posters/pantomima-mamma-mija-2026-12-28.jpg",
+  "link": "https://www.ticketline.com.mt/bookings/Shows.aspx?ProductionId=1385",
+  "blurb": "A proper Maltese panto in Birkirkara, 6pm shows across the holidays. Boo the baddie, cheer the dame, eat the pastizzi after.",
+  "poster": true,
+  "posterBy": "Fondazzjoni Teatrali Silvio Fleri Soler",
+  "posterSource": "https://www.ticketline.com.mt/images/productions/202612panomamma.png"
  },
  {
   "id": "manoel-new-year-concerts-2026-12-29",
@@ -616,6 +631,53 @@
   "posterSource": "https://images.ra.co/5ea80822aa7de7c27c356af6245096b38eb83dcc.png"
  },
  {
+  "id": "toy-room-nye-midnight-show-2026-12-31",
+  "title": "Toy Room NYE 2027: The Midnight Show",
+  "category": "NYE",
+  "date": "2026-12-31",
+  "time": "21:00",
+  "venue": "Toy Room",
+  "town": "St Julian's",
+  "price": "From €35",
+  "image": "images/posters/toy-room-nye-midnight-show-2026-12-31.jpg",
+  "link": "https://www.getyourtickets.com/event/life-events-ltd/toy-room-nye-2027-the-midnight-show/074IEA6E",
+  "blurb": "Red velvet, feathers, dancers and a confetti storm before midnight. Toy Room doing NYE like a cabaret that lost the plot (in a good way).",
+  "poster": true,
+  "posterBy": "Toy Room Malta",
+  "posterSource": "https://www.getyourtickets.com/uploadFiles/pEventi/d43bac1c8adebbfab3d8ed112c931919/post_1794849479_1920.jpg"
+ },
+ {
+  "id": "nye-2027-maria-nayler-mfcc-2026-12-31",
+  "title": "New Year's Eve 2027 with Maria Nayler",
+  "category": "NYE",
+  "date": "2026-12-31",
+  "time": "21:00",
+  "venue": "MFCC",
+  "town": "Ta' Qali",
+  "price": "From €15",
+  "image": "images/posters/nye-2027-maria-nayler-mfcc-2026-12-31.jpg",
+  "link": "https://eventworks.mt/gde-nye-2027",
+  "blurb": "Maria Nayler live plus Cathy K, Commander Jay and co on the decks, open bar and food stalls till 4am. Big room energy for the countdown.",
+  "poster": true,
+  "posterBy": "Global Dance Events",
+  "posterSource": "https://s3.eu-central-1.amazonaws.com/static-content.weareventworks.com/uploads/dy6q98Da2G4vPA9_.webp"
+ },
+ {
+  "id": "valletta-baroque-festival-2027-01-07",
+  "title": "Valletta Baroque Festival 2027",
+  "category": "Classical",
+  "date": "2027-01-07",
+  "endDate": "2027-01-24",
+  "venue": "Various venues",
+  "town": "Valletta",
+  "image": "images/posters/valletta-baroque-festival-2027-01-07.jpg",
+  "link": "https://www.festivals.mt/vbf",
+  "blurb": "Three weeks of harpsichords, period strings and goosebumps in Valletta's fanciest rooms. Your culture era starts here.",
+  "poster": true,
+  "posterBy": "Festivals Malta",
+  "posterSource": "https://static.wixstatic.com/media/ded41a_369ff643a3e5446eb115dc052753837d~mv2.png"
+ },
+ {
   "id": "brutal-rave-km3l-2027-01-08",
   "title": "Brutal Rave presents KM3L",
   "category": "Techno",
@@ -632,6 +694,22 @@
   "blurb": "Only hard techno, no compromises. First rave of 2027 and it's not easing you in."
  },
  {
+  "id": "victor-patrascan-biggest-problem-2027-01-08",
+  "title": "Victor Patrascan: The Biggest Problem in the World",
+  "category": "Comedy",
+  "date": "2027-01-08",
+  "time": "20:00",
+  "venue": "Teatru Salesjan",
+  "town": "Sliema",
+  "price": "From €15",
+  "image": "images/posters/victor-patrascan-biggest-problem-2027-01-08.jpg",
+  "link": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-sliema-malta-tickets-1994301329963",
+  "blurb": "Europe's permanently touring comedy nomad roasts modern life in broken English. 18+, front rows are safe (allegedly).",
+  "poster": true,
+  "posterBy": "the Comedy Nomad",
+  "posterSource": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-sliema-malta-tickets-1994301329963"
+ },
+ {
   "id": "nova-winter-wonderland-2027-01-09",
   "title": "NOVA Winter Wonderland",
   "category": "Party",
@@ -646,6 +724,22 @@
   "poster": true,
   "posterBy": "NOVA",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/nova-winterwonderland-cfc26beb-e5a8-4a36-9890-f75a7ff52e61.jpeg"
+ },
+ {
+  "id": "barock-vbf-2027-01-09",
+  "title": "BaRock",
+  "category": "Rock",
+  "date": "2027-01-09",
+  "time": "19:30",
+  "venue": "Teatru Manoel",
+  "town": "Valletta",
+  "price": "From €4.55",
+  "image": "images/posters/barock-vbf-2027-01-09.jpg",
+  "link": "https://www.showshappening.com/festivals-malta/barock-1",
+  "blurb": "The Rock Troupers crash the Baroque Festival with the ProMużika Ensemble. Bach meets power chords, and it slaps.",
+  "poster": true,
+  "posterBy": "Festivals Malta",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/barock-b3722375-1dc9-454a-99e8-3ca726023f21.jpeg"
  },
  {
   "id": "mahlers-9th-mpo-2027-01-10",
@@ -806,5 +900,21 @@
   "poster": true,
   "posterBy": "Glitch Club Series",
   "posterSource": "https://images.ra.co/4c5a52f7e290cd7fd26ccf6485f85898e262d9f9.png"
+ },
+ {
+  "id": "getaway-club-gozo-carnival-2027-02-04",
+  "title": "The Getaway Club: Gozo Carnival Weekender 2027",
+  "category": "Carnival",
+  "date": "2027-02-04",
+  "endDate": "2027-02-06",
+  "venue": "Various venues",
+  "town": "Gozo",
+  "price": "€35 weekender pass",
+  "image": "images/posters/getaway-club-gozo-carnival-2027-02-04.jpg",
+  "link": "https://www.showshappening.com/aa-ent/the-getaway-club-gozo-carnival-weekender-2027",
+  "blurb": "Malta's big party brands take over Gozo for Carnival: four events, three days, zero chill. Kicks off with Rodeo On Ice at Villa Fiorita. 17+.",
+  "poster": true,
+  "posterBy": "All Access Entertainment",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/the-getaway-club-gozo-carnival-weekender-2027-72145660-e12b-4046-a894-7a5528b1b491.jpeg"
  }
 ]
