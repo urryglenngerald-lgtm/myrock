@@ -646,6 +646,21 @@
   "posterSource": "https://s3.eu-central-1.amazonaws.com/static-content.weareventworks.com/uploads/dy6q98Da2G4vPA9_.webp"
  },
  {
+  "id": "valletta-baroque-festival-2027-01-07",
+  "title": "Valletta Baroque Festival 2027",
+  "category": "Classical",
+  "date": "2027-01-07",
+  "endDate": "2027-01-24",
+  "venue": "Various venues",
+  "town": "Valletta",
+  "image": "images/posters/valletta-baroque-festival-2027-01-07.jpg",
+  "link": "https://www.festivals.mt/vbf",
+  "blurb": "Around 30 concerts in Valletta's fanciest rooms, from Pergolesi to BaRock with The Rock Troupers. Your culture era starts here.",
+  "poster": true,
+  "posterBy": "Festivals Malta",
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/watermarkedflyers/barock-b3722375-1dc9-454a-99e8-3ca726023f21.jpeg"
+ },
+ {
   "id": "brutal-rave-km3l-2027-01-08",
   "title": "Brutal Rave presents KM3L",
   "category": "Techno",
@@ -692,22 +707,6 @@
   "poster": true,
   "posterBy": "NOVA",
   "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/nova-winterwonderland-cfc26beb-e5a8-4a36-9890-f75a7ff52e61.jpeg"
- },
- {
-  "id": "barock-vbf-2027-01-09",
-  "title": "BaRock",
-  "category": "Rock",
-  "date": "2027-01-09",
-  "time": "19:30",
-  "venue": "Teatru Manoel",
-  "town": "Valletta",
-  "price": "From €4.55",
-  "image": "images/posters/barock-vbf-2027-01-09.jpg",
-  "link": "https://www.showshappening.com/festivals-malta/barock-1",
-  "blurb": "The Rock Troupers crash the Baroque Festival with the ProMużika Ensemble. Bach meets power chords, and it slaps.",
-  "poster": true,
-  "posterBy": "Festivals Malta",
-  "posterSource": "https://showshappening.blob.core.windows.net/content/events/watermarkedflyers/barock-b3722375-1dc9-454a-99e8-3ca726023f21.jpeg"
  },
  {
   "id": "mahlers-9th-mpo-2027-01-10",
