@@ -294,22 +294,6 @@
   "blurb": "Hip hop, pop and disco with Caligari and DJ Mel, done by midnight. The 15+ crowd's pre NYE warm up."
  },
  {
-  "id": "pantomima-mamma-mija-2026-12-28",
-  "title": "Il-Pantomima Mamma Mija",
-  "category": "Panto",
-  "date": "2026-12-28",
-  "endDate": "2027-01-03",
-  "time": "18:00",
-  "venue": "Teatru San Alwigi",
-  "town": "Birkirkara",
-  "image": "images/posters/pantomima-mamma-mija-2026-12-28.jpg",
-  "link": "https://www.ticketline.com.mt/bookings/Shows.aspx?ProductionId=1385",
-  "blurb": "A proper Maltese panto in Birkirkara, 6pm shows across the holidays. Boo the baddie, cheer the dame, eat the pastizzi after.",
-  "poster": true,
-  "posterBy": "Fondazzjoni Teatrali Silvio Fleri Soler",
-  "posterSource": "https://www.ticketline.com.mt/images/productions/202612panomamma.png"
- },
- {
   "id": "manoel-new-year-concerts-2026-12-29",
   "title": "New Year Concerts at Teatru Manoel",
   "category": "Classical",
@@ -654,28 +638,12 @@
   "time": "21:00",
   "venue": "MFCC",
   "town": "Ta' Qali",
-  "price": "From €15",
   "image": "images/posters/nye-2027-maria-nayler-mfcc-2026-12-31.jpg",
   "link": "https://eventworks.mt/gde-nye-2027",
   "blurb": "Maria Nayler live plus Cathy K, Commander Jay and co on the decks, open bar and food stalls till 4am. Big room energy for the countdown.",
   "poster": true,
   "posterBy": "Global Dance Events",
   "posterSource": "https://s3.eu-central-1.amazonaws.com/static-content.weareventworks.com/uploads/dy6q98Da2G4vPA9_.webp"
- },
- {
-  "id": "valletta-baroque-festival-2027-01-07",
-  "title": "Valletta Baroque Festival 2027",
-  "category": "Classical",
-  "date": "2027-01-07",
-  "endDate": "2027-01-24",
-  "venue": "Various venues",
-  "town": "Valletta",
-  "image": "images/posters/valletta-baroque-festival-2027-01-07.jpg",
-  "link": "https://www.festivals.mt/vbf",
-  "blurb": "Three weeks of harpsichords, period strings and goosebumps in Valletta's fanciest rooms. Your culture era starts here.",
-  "poster": true,
-  "posterBy": "Festivals Malta",
-  "posterSource": "https://static.wixstatic.com/media/ded41a_369ff643a3e5446eb115dc052753837d~mv2.png"
  },
  {
   "id": "brutal-rave-km3l-2027-01-08",
@@ -739,7 +707,7 @@
   "blurb": "The Rock Troupers crash the Baroque Festival with the ProMużika Ensemble. Bach meets power chords, and it slaps.",
   "poster": true,
   "posterBy": "Festivals Malta",
-  "posterSource": "https://showshappening.blob.core.windows.net/content/events/flyers/barock-b3722375-1dc9-454a-99e8-3ca726023f21.jpeg"
+  "posterSource": "https://showshappening.blob.core.windows.net/content/events/watermarkedflyers/barock-b3722375-1dc9-454a-99e8-3ca726023f21.jpeg"
  },
  {
   "id": "mahlers-9th-mpo-2027-01-10",
