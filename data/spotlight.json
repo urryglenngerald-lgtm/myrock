@@ -1,5 +1,13 @@
 [
  {
+  "id": "ronaldo-992",
+  "image": "images/spotlight/ronaldo-992.jpg",
+  "chip": "Football",
+  "title": "Ronaldo just 8 goals from 1,000",
+  "text": "992 career goals and 38 trophies, after scoring in Al-Nassr's 3-1 Saudi Super Cup final win over Al-Ahli.",
+  "until": "2026-12-27T01:51:00+01:00"
+ },
+ {
   "id": "spacex-starship-43",
   "image": "images/spotlight/spacex-starship-43.jpg",
   "chip": "Space",
