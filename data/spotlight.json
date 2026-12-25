@@ -1,5 +1,13 @@
 [
  {
+  "id": "pope-christmas-ai",
+  "image": "images/spotlight/pope-christmas-ai.jpg",
+  "chip": "World",
+  "title": "The Pope's Christmas warning about AI",
+  "text": "Artificial intelligence made it into this year's Christmas message from the Vatican.",
+  "until": "2026-12-27T12:53:00+01:00"
+ },
+ {
   "id": "ronaldo-992",
   "image": "images/spotlight/ronaldo-992.jpg",
   "chip": "Football",
