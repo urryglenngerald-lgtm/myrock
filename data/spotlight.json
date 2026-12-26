@@ -1,5 +1,13 @@
 [
  {
+  "id": "king-charles-ratings",
+  "image": "images/spotlight/king-charles-ratings.jpg",
+  "chip": "TV",
+  "title": "King Charles beats Harry Potter",
+  "text": "Tops the UK Christmas TV ratings: 3.6M watched on BBC One (5.1M total) vs 2.7M for HBO's premiere.",
+  "until": "2026-12-28T22:31:00+01:00"
+ },
+ {
   "id": "trump-home-alone-2",
   "image": "images/spotlight/trump-home-alone-2.jpg",
   "chip": "Showbiz",
