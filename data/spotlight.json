@@ -1,5 +1,13 @@
 [
  {
+  "id": "trump-cuba-window",
+  "image": "images/spotlight/trump-cuba-window.jpg",
+  "chip": "World",
+  "title": "Trump gives Cuba a 'short' window",
+  "text": "A short window to negotiate, after the US strikes.",
+  "until": "2026-12-31T00:33:00+01:00"
+ },
+ {
   "id": "king-charles-ratings",
   "image": "images/spotlight/king-charles-ratings.jpg",
   "chip": "TV",
