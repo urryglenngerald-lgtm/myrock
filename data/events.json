@@ -71,7 +71,7 @@
   "blurb": "Paul Camilleri turns Malta's limestone and sea blues into layered fabric art. Last chance before it closes on 10 Jan, and a cheap date idea in Valletta.",
   "poster": true,
   "posterBy": "Valletta Cultural Agency",
-  "posterSource": "https://vca.gov.mt/wp-content/uploads/2026/09/1c624975-1499-4122-92c2-d193e48157eb.jpeg"
+  "posterSource": "https://media.spotlightmalta.com/media/2026/12/443de8ce-4dc2-4a42-b19b-f61a8b3a57fe.webp"
  },
  {
   "id": "santas-steam-factory-esplora-2026-12-21",
@@ -79,6 +79,7 @@
   "category": "Christmas",
   "date": "2026-12-21",
   "endDate": "2027-01-06",
+  "time": "10:00",
   "venue": "Esplora Interactive Science Centre",
   "town": "Kalkara",
   "image": "images/posters/santas-steam-factory-esplora-2026-12-21.jpg",
@@ -197,7 +198,7 @@
   "blurb": "A proper Maltese panto in Birkirkara, five shows only. Oh yes it is. Bring the nanna, bring the cousins, bring your loudest \"warajk!\".",
   "poster": true,
   "posterBy": "Teatru San Alwigi",
-  "posterSource": "https://www.ticketline.com.mt/images/productions/202612panomamma.png"
+  "posterSource": "https://media.spotlightmalta.com/media/2026/10/2e4e852b-ee12-49a5-997c-ad44b1902da9.webp"
  },
  {
   "id": "manoel-new-year-concerts-2026-12-29",
@@ -572,30 +573,16 @@
   "title": "NYE Fiesta",
   "category": "Techno",
   "date": "2026-12-31",
+  "time": "21:00",
   "venue": "Hub Gozo",
   "town": "Sannat",
+  "price": "€5 before midnight, €10 after",
   "image": "images/posters/nye-fiesta-hub-gozo-2026-12-31.jpg",
   "link": "https://ra.co/events/2615392",
   "blurb": "Ring in 2027 in a tiny Gozo pub with big techno and house energy: BRKxBRK, 2thirty8, i am dat i am and Jondi Power going b2b. 18+.",
   "poster": true,
   "posterBy": "Hub Gozo",
   "posterSource": "https://images.ra.co/e9308abc29499ec8e78a84b9832f25b1e89c96a7.png"
- },
- {
-  "id": "gozo-new-years-eve-2027-2026-12-31",
-  "title": "Gozo New Year's Eve 2027",
-  "category": "NYE",
-  "date": "2026-12-31",
-  "time": "21:00",
-  "venue": "Independence Square",
-  "town": "Victoria, Gozo",
-  "price": "Free",
-  "image": "images/posters/gozo-new-years-eve-2027-2026-12-31.jpg",
-  "link": "https://eventsingozo.com/event/gozo-new-years-eve/",
-  "blurb": "Gozo's free open air countdown in It-Tokk. Live music from 21:00 till 01:30, zero ticket faff, maximum hugging strangers at midnight.",
-  "poster": true,
-  "posterBy": "Ministry for Gozo",
-  "posterSource": "https://eventsingozo.com/wp-content/uploads/2026/10/ChristmasPoster-11.jpg"
  },
  {
   "id": "a-new-years-toast-gaulitanus-2027-01-01",
