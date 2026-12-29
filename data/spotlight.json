@@ -1,5 +1,13 @@
 [
  {
+  "id": "jagger-longevity",
+  "image": "images/spotlight/jagger-longevity.jpg",
+  "chip": "Music",
+  "title": "Mick Jagger, 83, on staying young",
+  "text": "High-intensity training and no wild partying since 40. The trend he can't stand? Ice baths. 🧊",
+  "until": "2026-12-31T03:46:00+01:00"
+ },
+ {
   "id": "trump-cuba-window",
   "image": "images/spotlight/trump-cuba-window.jpg",
   "chip": "World",
