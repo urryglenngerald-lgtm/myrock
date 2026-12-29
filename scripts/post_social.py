@@ -60,6 +60,9 @@ def pick(events, state, today):
 def when_line(e, today):
     start, end = d(e["date"]), d(e.get("endDate") or e["date"])
     fmt = lambda x: f"{x.strftime('%a')} {x.day} {x.strftime('%b')}"
+    # An overnight party (starts in the evening, ends after midnight) is one night, not a run
+    if end == start + dt.timedelta(days=1) and (e.get("time") or "") >= "20:00":
+        end = start
     if end != start:
         line = f"Now on, till {fmt(end)}" if start <= today else f"{fmt(start)} to {fmt(end)}"
     elif start == today:
