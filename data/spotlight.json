@@ -1,5 +1,13 @@
 [
  {
+  "id": "gemini-code-breach",
+  "image": "images/spotlight/gemini-code-breach.jpg",
+  "chip": "Tech",
+  "title": "Hacker steals Google's Gemini AI code",
+  "text": "The breach happened over Christmas. Google says there's no sign user data was accessed.",
+  "until": "2026-12-31T23:31:00+01:00"
+ },
+ {
   "id": "jagger-longevity",
   "image": "images/spotlight/jagger-longevity.jpg",
   "chip": "Music",
