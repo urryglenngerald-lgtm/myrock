@@ -1,5 +1,13 @@
 [
  {
+  "id": "kont-taf-railway",
+  "image": "images/spotlight/kont-taf-railway.jpg",
+  "chip": "Kont taf?",
+  "title": "Malta had a railway",
+  "text": "The little steam train ran from Valletta up to Mdina and Rabat, until it stopped in 1931.",
+  "until": "2027-01-01T22:03:00+01:00"
+ },
+ {
   "id": "diddy-release-date",
   "image": "images/spotlight/diddy-release-date.jpg",
   "chip": "Showbiz",
