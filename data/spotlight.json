@@ -1,5 +1,13 @@
 [
  {
+  "id": "italy-finance-cyberattack",
+  "image": "images/spotlight/italy-finance-cyberattack.jpg",
+  "chip": "Tech",
+  "title": "Cyberattack hits dozens of Italian financial firms",
+  "text": "A shared IT provider was breached in the autumn, and customers are only now being told their data was stolen.",
+  "until": "2027-01-01T23:12:00+01:00"
+ },
+ {
   "id": "kont-taf-railway",
   "image": "images/spotlight/kont-taf-railway.jpg",
   "chip": "Kont taf?",
