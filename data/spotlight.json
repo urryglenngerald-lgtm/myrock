@@ -1,5 +1,13 @@
 [
  {
+  "id": "diddy-release-date",
+  "image": "images/spotlight/diddy-release-date.jpg",
+  "chip": "Showbiz",
+  "title": "Diddy's prison release date moved up",
+  "text": "Now due out on 7 January 2028, instead of May 2028.",
+  "until": "2027-01-01T20:21:00+01:00"
+ },
+ {
   "id": "gemini-code-breach",
   "image": "images/spotlight/gemini-code-breach.jpg",
   "chip": "Tech",
