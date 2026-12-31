@@ -812,14 +812,16 @@
   "title": "Lunar Cycle: Psychedelic NYE Blast",
   "category": "NYE",
   "date": "2026-12-31",
+  "time": "21:00",
   "venue": "Secret location",
   "town": "Malta",
+  "price": "€20 online",
   "link": "https://tickets.trackagescheme.com/events/lunar-cycle-psychedelic-nye-blast",
   "image": "images/posters/lunar-cycle-psychedelic-nye-2026-12-31.jpg",
   "poster": true,
   "posterBy": "Trackage Scheme",
   "posterSource": "https://tdqylvqcoxnyzqkesibj.supabase.co/storage/v1/object/public/event-images/poster/1795699630374-e962f9h42ar.webp",
-  "blurb": "Psytrance in the middle of nowhere at a secret spot, cosmic vibes till sunrise. For the ones who think Paceville is a bit much on NYE."
+  "blurb": "Psytrance at a secret spot from 9pm till sunrise, six DJs and only 250 tickets. For the ones who think Paceville is a bit much on NYE."
  },
  {
   "id": "new-year-at-twentytwo-2026-12-31",
@@ -854,34 +856,18 @@
   "blurb": "Rooftop party with bubbly on arrival, DJs and front row seats for the St Julian's fireworks. Last entry midnight, so don't be fashionably late."
  },
  {
-  "id": "zejtune-spazju-kreattiv-2027-01-02",
-  "title": "Żejtune at Spazju Kreattiv",
-  "category": "Film",
-  "date": "2027-01-02",
-  "endDate": "2027-01-03",
-  "time": "17:00",
-  "venue": "Spazju Kreattiv",
-  "town": "Valletta",
-  "link": "https://zejtunefilm.com/linktree",
-  "image": "images/posters/zejtune-spazju-kreattiv-2027-01-02.jpg",
-  "poster": true,
-  "posterBy": "Żejtune Film",
-  "posterSource": "https://zejtunefilm.com/",
-  "blurb": "Alex Camilleri's Maltese film about land, folk music and an 80 year old singer with more energy than you. Catch it on the big screen before it's gone."
- },
- {
   "id": "the-light-of-joy-2027-01-03",
   "title": "The Light of Joy",
   "category": "Classical",
   "date": "2027-01-03",
   "time": "19:30",
-  "venue": "Kunvent Santu Wistin",
+  "venue": "St Augustine Church",
   "town": "Victoria, Gozo",
   "price": "Free",
   "link": "https://eventsingozo.com/event/the-light-of-joy/",
   "image": "images/posters/the-light-of-joy-2027-01-03.jpg",
   "poster": true,
-  "posterBy": "Mro Antoine Mercieca",
+  "posterBy": "Ministry for Gozo",
   "posterSource": "https://eventsingozo.com/wp-content/uploads/2026/09/Poster-Concert-January-2027-770x1024.jpg",
   "blurb": "Epiphany concert in Victoria by Mro Antoine Mercieca, all light, hope and big voices. Free, so drag nanna along."
  },
@@ -902,21 +888,6 @@
   "blurb": "Claudette Pace is back on the jazz scene after almost 15 years, with a killer trio reworking standards and some surprise picks. Free entry at the back, tables if you're feeling fancy."
  },
  {
-  "id": "small-epiphanies-2027-01-14",
-  "title": "Small Epiphanies",
-  "category": "Exhibition",
-  "date": "2027-01-14",
-  "endDate": "2027-03-21",
-  "venue": "Spazju Ċ, Spazju Kreattiv",
-  "town": "Valletta",
-  "link": "https://spazjukreattiv.org/event/small-epiphanies",
-  "image": "images/posters/small-epiphanies-2027-01-14.jpg",
-  "poster": true,
-  "posterBy": "Spazju Kreattiv",
-  "posterSource": "https://i0.wp.com/spazjukreattiv.org/wp-content/uploads/2026/08/Small-Epiphanies_Hero-Image-for-Website_1920x1080-scaled.png?fit=2560%2C1440&ssl=1",
-  "blurb": "Local and international artists asking what wellbeing in Malta even means right now. Big questions, cool art, and a solid excuse to escape the January blues."
- },
- {
   "id": "joy-classix-2027-02-09",
   "title": "Joy Classix",
   "category": "Party",
@@ -930,6 +901,6 @@
   "poster": true,
   "posterBy": "Joy Classix",
   "posterSource": "https://s3.eu-central-1.amazonaws.com/static-content.weareventworks.com/uploads/kpxs9wHW3P441Bk_.webp",
-  "blurb": "Carnival Tuesday at Toy Room with the classics turned up loud. Last big night before Lent, so make it count."
+  "blurb": "Classics night at Toy Room on the eve of a public holiday, so no alarm the next morning. Big tunes, small price."
  }
 ]
