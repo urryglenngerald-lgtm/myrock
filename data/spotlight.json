@@ -1,5 +1,13 @@
 [
  {
+  "id": "happy-new-year-2027",
+  "image": "images/spotlight/happy-new-year-2027.jpg",
+  "chip": "myRock",
+  "title": "Happy New Year from myRock",
+  "text": "Thanks for rocking with us since launch. Here's to a 2027 full of nights out. 🎆",
+  "until": "2027-01-02T18:04:00+01:00"
+ },
+ {
   "id": "italy-finance-cyberattack",
   "image": "images/spotlight/italy-finance-cyberattack.jpg",
   "chip": "Tech",
