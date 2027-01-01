@@ -1,5 +1,12 @@
 [
   {
+    "id": "2027-is-here",
+    "title": "2027 is here!",
+    "src": "videos/2027-is-here.mp4",
+    "poster": "videos/2027-is-here.jpg",
+    "added": "2027-01-01"
+  },
+  {
     "id": "boxing-day",
     "title": "Boxing Day? Not in Malta",
     "src": "videos/boxing-day.mp4",
