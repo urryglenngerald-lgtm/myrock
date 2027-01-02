@@ -1,5 +1,13 @@
 [
  {
+  "id": "iran-leader-strike",
+  "image": "images/spotlight/iran-leader-strike.jpg",
+  "chip": "World",
+  "title": "US and Israel say Iran's leader is dead",
+  "text": "Supreme Leader Mojtaba Khamenei was targeted in a strike. Iran has not confirmed his death.",
+  "until": "2027-01-04T18:56:00+01:00"
+ },
+ {
   "id": "us-strikes-iran",
   "image": "images/spotlight/us-strikes-iran.jpg",
   "chip": "World",
