@@ -79,7 +79,7 @@ Rules:
 
 - Only `name` is required. Buttons (Menu, Order, WhatsApp, Call, Map) appear only for what you fill in.
 - `image`: the restaurant's own poster or menu photo, saved in `images/knock/`.
-- `plan`: `"top"` = Top spot (yellow card, glowing, always first). Leave it out for a standard listing.
+- `plan`: `"top"` = Top spot (star label, always first). Leave it out for a standard listing.
 - `from` / `until`: the paid dates. The listing appears and disappears by itself, so an unpaid month never stays up.
 - `cuisine`: the filter chips are built from this, so keep the spelling the same (Burgers, Pizza, Maltese, Asian...).
 - WhatsApp messages arrive saying "Saw you on Knock (myRock)", so the restaurant can see where customers came from.
