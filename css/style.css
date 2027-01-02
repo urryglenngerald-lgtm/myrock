@@ -704,3 +704,15 @@ button{font:inherit}
 /* Pictures that grow to fill a column keep the poster centred on its blurred backdrop */
 .feed .fd-img{display:flex;align-items:center;justify-content:center}
 .feed .fd-img .fd-poster{flex:0 0 auto}
+
+/* Glassy, mirror look (2 Jan 2027): pink sunset over a mirror sea behind everything, fixed so it stays put while the glass scrolls over it */
+.page{background:transparent}
+.page::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(rgba(40,0,28,.28),rgba(40,0,28,.28)),#3a0022 url(../images/bg/sea-portrait.jpg) center 28%/cover no-repeat}
+@media (min-aspect-ratio:1/1){.page::before{background-image:linear-gradient(rgba(40,0,28,.28),rgba(40,0,28,.28)),url(../images/bg/sea-landscape.jpg);background-position:center 40%}}
+/* mirror sheen: a soft diagonal reflection across glass surfaces */
+.glass,.glass-dark,.fd{position:relative}
+.glass::after,.glass-dark::after,.fd::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(125deg,rgba(255,255,255,.20) 0%,rgba(255,255,255,.06) 22%,rgba(255,255,255,0) 38%,rgba(255,255,255,0) 72%,rgba(255,255,255,.07) 100%)}
+.glass{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.34)}
+.fd{background:linear-gradient(160deg,rgba(96,26,150,.40),rgba(40,6,72,.50))}
