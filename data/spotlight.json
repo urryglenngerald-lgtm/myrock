@@ -1,5 +1,13 @@
 [
  {
+  "id": "us-strikes-iran",
+  "image": "images/spotlight/us-strikes-iran.jpg",
+  "chip": "World",
+  "title": "US strikes Iran",
+  "text": "Trump confirms a missile, air and drone attack.",
+  "until": "2027-01-04T01:09:00+01:00"
+ },
+ {
   "id": "happy-new-year-2027",
   "image": "images/spotlight/happy-new-year-2027.jpg",
   "chip": "myRock",
